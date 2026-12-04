@@ -35,10 +35,11 @@
         ],
         [
             'label' => 'Client story 07',
-            'title' => 'Stockton Granny Annexe',
-            'text' => 'Explore the finish, layout and practical details of this completed Stockton annexe.',
-            'image' => 'frontend/assets/testimonials/video-gift-stockton-hd.jpg',
-            'video' => 'https://www.youtube.com/embed/j-3znarJCCM?autoplay=1&rel=0',
+            'title' => '7 m × 6.81 m Two-Bedroom Granny Annexe – Rowley Regis',
+            'text' => 'Take a look inside this 47.7 m² garden annexe in Rowley Regis. A near-square layout makes room for two bedrooms, while wide French doors connect the living space to the garden.',
+            'image' => 'https://i.ytimg.com/vi/JH5hQJGxkqA/maxresdefault.jpg',
+            'video' => 'https://www.youtube.com/embed/JH5hQJGxkqA?autoplay=1&rel=0',
+            'slug' => '7m-x-6-81m-two-bedroom-granny-annexe-rowley-regis',
         ],
         [
             'label' => 'Client story 03',
@@ -53,22 +54,24 @@
             'title' => '13.5m x 6.5m Luxury Two Bedroom Granny Annexe Client Handover',
             'text' => 'Explore this substantial 87.75m² two-bedroom annexe with premium triple glazing, a spacious living area and complete modern facilities.',
             'image' => 'frontend/assets/testimonials/sidcup-aerial.jpg',
-            'video' => null,
+            'video' => 'https://www.youtube.com/embed/64js_X_vruo?autoplay=1&rel=0',
             'slug' => '13-5m-x-6-5m-luxury-two-bedroom-granny-annexe-client-handover',
         ],
         [
             'label' => 'Client story 08',
-            'title' => 'Granny Annexe Handover Staines',
-            'text' => 'Hear directly from our clients following the completion and handover of their new bespoke garden annexe in Staines.',
-            'image' => 'frontend/assets/testimonials/video-gift-staines-hd.jpg',
-            'video' => 'https://www.youtube.com/embed/2pixAftz_uU?autoplay=1&rel=0',
+            'title' => 'Stockton-on-Tees Garden Annexe – Project Walkthrough',
+            'text' => 'Step inside our completed Stockton-on-Tees annexe for a closer look at the layout, the finishes and how the space feels as you move through it.',
+            'image' => 'frontend/assets/testimonials/video-gift-stockton-hd.jpg',
+            'video' => 'https://www.youtube.com/embed/j-3znarJCCM?autoplay=1&rel=0',
+            'slug' => 'stockton-on-tees-garden-annexe-project-walkthrough',
         ],
         [
             'label' => 'Client story 09',
-            'title' => 'Behind the Scenes of a Granny Annexe Build',
-            'text' => 'See a high-quality steel-frame granny annexe take shape, from the early construction stages through to the final finishes.',
-            'image' => 'frontend/assets/testimonials/video-build-behind-scenes-hd.jpg',
-            'video' => 'https://www.youtube.com/embed/-8Eud1S0bwk?autoplay=1&rel=0',
+            'title' => '9.93 m × 4.70 m One-Bedroom Granny Annexe – Staines Client Handover',
+            'text' => 'Meet our clients at handover in Wraysbury, Staines-upon-Thames, and explore their 46.7 m² one-bedroom garden annexe with anthracite French doors and a fitted kitchen.',
+            'image' => 'frontend/assets/testimonials/video-gift-staines-hd.jpg',
+            'video' => 'https://www.youtube.com/embed/2pixAftz_uU?autoplay=1&rel=0',
+            'slug' => '9-93m-x-4-70m-one-bedroom-granny-annexe-staines-client-handover',
         ],
     ];
     $homeStories = [
@@ -94,7 +97,10 @@
         }
 
         usort($visibleStories, function ($firstStory, $secondStory) {
-            return (int) empty($firstStory['slug']) <=> (int) empty($secondStory['slug']);
+            preg_match('/(\d+)$/', $firstStory['label'], $firstMatch);
+            preg_match('/(\d+)$/', $secondStory['label'], $secondMatch);
+
+            return (int) ($firstMatch[1] ?? 0) <=> (int) ($secondMatch[1] ?? 0);
         });
     }
 @endphp
