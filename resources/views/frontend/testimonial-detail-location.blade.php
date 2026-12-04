@@ -52,7 +52,7 @@
                 <h5 class="bs-subtitle-4"><span class="text">Project details</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
                 <div class="anx-story-specs__heading">
                     <h2 class="bs-sec-title-4">A closer look at the finished annexe</h2>
-                    <p class="bs-p-4">The dimensions, layout choices and finishes featured in this completed Staines-upon-Thames project.</p>
+                    <p class="bs-p-4">The dimensions, layout choices and finishes featured in this completed garden annexe project.</p>
                 </div>
                 <div class="anx-story-specs__grid">
                     @foreach ($story['features'] as $feature)
