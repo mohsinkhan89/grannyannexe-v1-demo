@@ -11451,7 +11451,12 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
     }
 
     .anx-story-card__body p {
-        min-height: 0
+        display: block;
+        min-height: 0;
+        overflow: visible;
+        text-overflow: clip;
+        -webkit-line-clamp: unset;
+        line-clamp: unset
     }
 
     .anx-testimonials-hero {
