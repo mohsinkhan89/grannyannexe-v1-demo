@@ -39,6 +39,7 @@
             'text' => 'Explore the finish, layout and practical details of this completed Stockton annexe.',
             'image' => 'frontend/assets/testimonials/video-gift-stockton-hd.jpg',
             'video' => 'https://www.youtube.com/embed/j-3znarJCCM?autoplay=1&rel=0',
+            'slug' => 'stockton-on-tees-garden-annexe-project-walkthrough',
         ],
         [
             'label' => 'Client story 03',
@@ -62,6 +63,7 @@
             'text' => 'Hear directly from our clients following the completion and handover of their new bespoke garden annexe in Staines.',
             'image' => 'frontend/assets/testimonials/video-gift-staines-hd.jpg',
             'video' => 'https://www.youtube.com/embed/2pixAftz_uU?autoplay=1&rel=0',
+            'slug' => '9-93m-x-4-70m-one-bedroom-granny-annexe-staines-client-handover',
         ],
         [
             'label' => 'Client story 09',

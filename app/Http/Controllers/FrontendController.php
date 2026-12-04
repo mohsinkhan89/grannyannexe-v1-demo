@@ -108,6 +108,66 @@ class FrontendController extends Controller
             '13-5m-x-6-5m-luxury-two-bedroom-granny-annexe-client-handover' => 'frontend.testimonial-detail-sidcup',
         ];
 
+        $locationTestimonials = [
+            'stockton-on-tees-garden-annexe-project-walkthrough' => [
+                'location' => 'Stockton-on-Tees',
+                'title' => 'Inside a Bespoke Garden Annexe in Stockton-on-Tees',
+                'meta_description' => 'Step inside a completed bespoke garden annexe in Stockton-on-Tees and explore its layout, proportions and finishes in this project walkthrough.',
+                'card_title' => 'Stockton-on-Tees Garden Annexe – Project Walkthrough',
+                'intro' => 'Step inside our completed Stockton-on-Tees annexe for a closer look at the layout, the finishes and how the space feels as you move through it.',
+                'paragraphs' => [
+                    'How much space would feel right for your family? Join us inside this completed garden annexe in Stockton-on-Tees. As you follow the walkthrough, you can get a sense of the proportions, see how the rooms relate to one another and look at the finishes up close.',
+                    'If you’re sketching ideas for your own garden, picture an ordinary day as you watch. Where would you put your favourite chair? Which spaces would you want close together? Seeing a finished annexe can make those early design decisions easier.',
+                ],
+                'image' => 'frontend/assets/testimonials/video-gift-stockton-hd.jpg',
+                'video' => 'https://www.youtube.com/embed/j-3znarJCCM?autoplay=1&rel=0',
+                'video_heading' => 'Walk through the completed Stockton-on-Tees annexe',
+                'video_text' => 'See the layout, proportions and finishes up close, and imagine how a bespoke annexe could work for your family.',
+                'review' => 'Seeing a finished annexe can make those early design decisions easier.',
+                'reviewer' => 'Stockton-on-Tees Garden Annexe',
+                'review_label' => 'Project walkthrough',
+                'features' => [],
+            ],
+            '9-93m-x-4-70m-one-bedroom-granny-annexe-staines-client-handover' => [
+                'location' => 'Wraysbury, Staines-upon-Thames',
+                'title' => 'Inside a One-Bedroom Garden Annexe in Staines-upon-Thames',
+                'meta_description' => 'Explore a 9.93m x 4.70m one-bedroom garden annexe in Wraysbury, Staines-upon-Thames, with fitted kitchen, storage and anthracite French doors.',
+                'card_title' => '9.93 m × 4.70 m One-Bedroom Granny Annexe – Staines Client Handover',
+                'intro' => 'Meet our clients at handover in Wraysbury, Staines-upon-Thames, and explore their 46.7 m² one-bedroom garden annexe with anthracite French doors and a fitted kitchen.',
+                'paragraphs' => [
+                    'At just under ten metres long, this steel-frame garden annexe in Wraysbury has space for a living room, fitted kitchen, separate bedroom and shower room. Its 9.93 m × 4.70 m footprint makes it a useful example for anyone planning one-bedroom accommodation in a long garden.',
+                    'A pair of 1.5 m-wide French doors opens onto the garden. The anthracite frames sit against composite cladding, which wraps around the front and both sides. Inside, white plastered walls and laminate flooring give the rooms a simple backdrop for the clients’ own furniture.',
+                    'The layout also makes room for two sets of double-door storage, and the bedroom design allows for a dressing table with sockets positioned to suit it. Watch the handover to hear from the clients themselves and see how those choices came together.',
+                ],
+                'image' => 'frontend/assets/testimonials/video-gift-staines-hd.jpg',
+                'video' => 'https://www.youtube.com/embed/2pixAftz_uU?autoplay=1&rel=0',
+                'video_heading' => 'Watch the Staines client handover',
+                'video_text' => 'Hear from the clients and see how the one-bedroom layout, storage and finishes came together.',
+                'review' => 'Watch the handover to hear from the clients themselves and see how those choices came together.',
+                'reviewer' => 'One-Bedroom Granny Annexe',
+                'review_label' => 'Staines client handover',
+                'features' => [
+                    ['title' => 'Footprint', 'text' => '9.93 m × 4.70 m, providing 46.7 m² of one-bedroom accommodation.'],
+                    ['title' => 'Living spaces', 'text' => 'Living room, fitted kitchen, separate bedroom and shower room.'],
+                    ['title' => 'Garden access', 'text' => 'A pair of 1.5 m-wide French doors with anthracite frames.'],
+                    ['title' => 'Exterior', 'text' => 'Composite cladding across the front and both sides.'],
+                    ['title' => 'Interior finish', 'text' => 'White plastered walls and laminate flooring.'],
+                    ['title' => 'Storage', 'text' => 'Two sets of double-door storage built into the layout.'],
+                    ['title' => 'Bedroom detail', 'text' => 'Space for a dressing table with sockets positioned to suit it.'],
+                    ['title' => 'Structure', 'text' => 'A steel-frame garden annexe designed for a long garden.'],
+                ],
+            ],
+        ];
+
+        if (isset($locationTestimonials[$slug])) {
+            $blogs = $this->getBlogs();
+            $services = $this->getServices();
+            $contentpages = $this->getContentPages();
+            $story = $locationTestimonials[$slug];
+
+            return view('frontend.testimonial-detail-location', compact('blogs', 'services', 'contentpages', 'story'));
+        }
+
         abort_unless(isset($testimonialPages[$slug]), 404);
 
         $blogs = $this->getBlogs();
