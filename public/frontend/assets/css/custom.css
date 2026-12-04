@@ -11151,7 +11151,13 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
     min-height: 118px;
     margin: 0 0 23px;
     color: #68747a;
-    line-height: 1.65
+    line-height: 1.65;
+    display: -webkit-box;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4
 }
 
 .anx-story-card__link {
@@ -11445,7 +11451,12 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
     }
 
     .anx-story-card__body p {
-        min-height: 0
+        display: block;
+        min-height: 0;
+        overflow: visible;
+        text-overflow: clip;
+        -webkit-line-clamp: unset;
+        line-clamp: unset
     }
 
     .anx-testimonials-hero {
