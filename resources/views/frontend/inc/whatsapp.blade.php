@@ -945,6 +945,10 @@
 </style>
 @else
 
+@php
+    $whatsappNumber = preg_replace('/\D+/', '', (string) setting('site.whatsapp_number'));
+@endphp
+
 <div class="wa__btn_popup">
     <div class="wa__btn_popup_txt">Need Help? <strong>Contact Us</strong></div>
     <div class="wa__btn_popup_icon"></div>
@@ -959,14 +963,16 @@
     <div class="wa__popup_content wa__popup_content_left">
         <div class="wa__popup_notice">The team typically replies in a few minutes.</div>
         <div class="wa__popup_content_list">
+            @if ($whatsappNumber)
             <div class="wa__popup_content_item">
-                <a target="_blank" href="https://wa.me/447868766928" class="wa__stt wa__stt_online">
+                <a target="_blank" href="https://wa.me/{{ $whatsappNumber }}" class="wa__stt wa__stt_online">
                     <div class="wa__popup_txt">
                         <div class="wa__member_name d-flex align-items-center p-3"><i class="fab fa-whatsapp me-3" style="font-size: 30px; color: #2db742;"></i>WhatsApp Us</div>
                         <div class="wa__member_duty"></div>
                     </div>
                 </a>
             </div>
+            @endif
             <div class="wa__popup_content_item">
                 <a href="tel:{{setting('site.web-phone')}}" class="wa__stt wa__stt_online" style="border-left-color: #0042b9;">
                     <div class="wa__popup_txt">
