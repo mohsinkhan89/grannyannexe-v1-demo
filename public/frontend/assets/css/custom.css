@@ -4847,8 +4847,10 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
     }
 
     .wa-back-to-top:is(.active) {
-        right: 22px;
-        bottom: 11%;
+        /* right: 22px;
+        bottom: 11%; */
+        right: 35px;
+        bottom: 13%;
     }
 
     .bs-about-4-project .title {
