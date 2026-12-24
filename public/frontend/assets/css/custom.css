@@ -12880,3 +12880,10 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
     .anx-story-detail-main--feature-pair .anx-story-detail-main__copy:nth-child(2) { padding: 34px 25px 30px; }
     .anx-story-detail-main--feature-pair .anx-story-detail-main__copy h2 { font-size: 29px; }
 }
+
+/* Compact the whole frontend on small desktop screens at normal browser zoom. */
+@media screen and (min-width: 1200px) and (max-width: 1399.98px) {
+    html {
+        zoom: 0.9;
+    }
+}
