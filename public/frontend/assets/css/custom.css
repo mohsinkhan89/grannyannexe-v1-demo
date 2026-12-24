@@ -7708,7 +7708,8 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
     }
 
     .wa-back-to-top:is(.active) {
-        bottom: 12.5%
+        /* bottom: 12.5% */
+        bottom: 16%;
     }
 
     .thankyou-main {
