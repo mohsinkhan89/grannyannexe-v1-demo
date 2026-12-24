@@ -3848,8 +3848,9 @@ picture.jarallax-img img {
 }
 
 .wa-back-to-top:is(.active) {
-    bottom: 10.5%;
-    right: 32px
+    /* bottom: 10.5%; */
+    bottom: 12%;
+    right: 40px;
 }
 
 .wa-back-to-top:is(.active):hover::after {
