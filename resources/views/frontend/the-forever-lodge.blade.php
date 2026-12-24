@@ -129,7 +129,7 @@
                     </div>
                     <div class="gl-spec-info">
                         <span class="gl-spec-label">BEDROOMS</span>
-                        <span class="gl-spec-value">2 People</span>
+                        <span class="gl-spec-value">2 Bedrooms</span>
                     </div>
                 </div>
 

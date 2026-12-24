@@ -608,7 +608,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                         <h4 class="bs-h-1 title">9m x 4m Oak Lodge</h4>
                         <span class="build-price-badge">FROM £88,350 TURNKEY</span>
                         <p class="bs-p-4 disc">
-                            Compact, beautifully designed and incredibly versatile, The Garden Studio is the smallest annexe within our range that we would comfortably recommend for full-time living.
+                            With a generous 9m x 4m footprint, Oak Lodge combines a separate bedroom with spacious living, kitchen and dining areas. Its one-bedroom layout offers privacy and room to relax, creating a comfortable home for full-time independent living.
                         </p>
                         <h5 class="bs-h-1 number">02</h5>
                     </a>
@@ -623,7 +623,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                         <h4 class="bs-h-1 title">8m x 4m The Willow Lodge</h4>
                         <span class="build-price-badge">FROM £83,125 TURNKEY</span>
                         <p class="bs-p-4 disc">
-                            Compact, beautifully designed and incredibly versatile, The Garden Studio is the smallest annexe within our range that we would comfortably recommend for full-time living.
+                            The Willow Lodge makes the most of its 8m x 4m footprint with a private bedroom, a practical living and kitchen area, and a fitted shower room. This thoughtfully arranged one-bedroom annexe balances everyday comfort with efficient use of garden space.
                         </p>
                         <h5 class="bs-h-1 number">03</h5>
                     </a>
@@ -677,7 +677,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                             <img src="{{ url('frontend/assets/img/garden-living/garden-haven/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
                         </div>
                         <h4 class="bs-h-1 title">10m x 4.7m The Garden Haven</h4>
-                        <span class="build-price-badge">FROM g£98,125 Turnkey</span>
+                        <span class="build-price-badge">FROM £98,125 Turnkey</span>
                         <p class="bs-p-4 disc">
                             Generously proportioned and thoughtfully designed, The Garden Haven is a spacious one-bedroom granny annexe created for comfortable, independent living within the garden.
                         </p>

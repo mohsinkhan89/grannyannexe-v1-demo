@@ -1,13 +1,13 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
-    <meta name="title" content="The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe | Garden Living">
+    <meta name="title" content="Oak Lodge – 9m x 4m One Bedroom Granny Annexe">
     <meta name="description"
-        content="Explore The Garden Studio, our 5.5m x 4m open-plan granny annexe. Fully insulated, turnkey steel frame garden rooms built to BS3632 residential standards with triple glazing included.">
-    <meta property="og:title" content="The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe">
+        content="Explore Oak Lodge, our 9m x 4m one-bedroom granny annexe. Fully insulated, turnkey steel frame garden rooms built to BS3632 residential standards with triple glazing included.">
+    <meta property="og:title" content="Oak Lodge – 9m x 4m One Bedroom Granny Annexe">
     <meta property="og:description"
         content="Discover our luxury turnkey steel-frame granny annexe. Warm, quiet, energy-efficient, and fully fitted.">
-    <meta name="twitter:title" content="The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe">
+    <meta name="twitter:title" content="Oak Lodge – 9m x 4m One Bedroom Granny Annexe">
     <meta name="twitter:description"
         content="Discover our luxury turnkey steel-frame granny annexe. Warm, quiet, energy-efficient, and fully fitted.">
 @endsection
@@ -19,20 +19,20 @@
 
         "@type":"Service",
 
-        "name":"Garden Studio",
+        "name":"Oak Lodge",
 
         "provider":{
         "@type":"Organization",
         "name":"The Granny Annexe Company"
         },
 
-        "serviceType":"Garden Studio Installation"
+        "serviceType":"Oak Lodge Installation"
         }
     </script>
 @endsection
 
 @section('title')
-    The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe | Garden Living
+    Oak Lodge – 9m x 4m One Bedroom Granny Annexe
 @endsection
 
 @section('css')
@@ -54,7 +54,7 @@
                         <div class="gl-hero-content wa-fadeInUp">
                             <span class="gl-badge wa-fadeInUp">COMPACT. LUXURY. INDEPENDENT LIVING</span>
                             <h1 class="bs-hero-4-title wa-split-right wa-capitalize">Oak Lodge</h1>
-                            <p class="gl-hero-subtitle wa-fadeInUp">9m x 4m Open-Plan Granny Annexe</p>
+                            <p class="gl-hero-subtitle wa-fadeInUp">9m x 4m One Bedroom Granny Annexe</p>
 
                             <div class="gl-hero-price-block wa-fadeInUp">
                                 <span class="gl-price-label">FROM</span>
@@ -97,7 +97,7 @@
                         <div class="gl-hero-image-container wa-fadeInRight">
                             <div class="gl-hero-image-wrapper wa-fadeInUp">
                                 <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/hero-section-img-new.png') }}"
-                                    alt="The Garden Studio Annexe Exterior Render" class="gl-img-fluid">
+                                    alt="Oak Lodge Annexe Exterior Render" class="gl-img-fluid">
                             </div>
                         </div>
                     </div>
@@ -134,7 +134,7 @@
                         <i class="fa-solid fa-users"></i>
                     </div>
                     <div class="gl-spec-info">
-                        <span class="gl-spec-label">BADROOMS</span>
+                        <span class="gl-spec-label">BEDROOMS</span>
                         <span class="gl-spec-value">1 Bedroom Granny Annexe</span>
                     </div>
                 </div>
@@ -216,7 +216,7 @@
                 <div class="gl-tab-panel" id="tab-living">
                     <div class="gl-panel-image-wrap">
                         <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-living.png') }}"
-                            alt="Garden Studio Living Area Render" class="gl-panel-img">
+                            alt="Oak Lodge Living Area Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Warm, bright, and highly insulated living quarters customized
                             with real wood floors.</div>
                     </div>
@@ -226,7 +226,7 @@
                 <div class="gl-tab-panel" id="tab-kitchen">
                     <div class="gl-panel-image-wrap">
                         <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-kitchen.png') }}"
-                            alt="Garden Studio Kitchen Render" class="gl-panel-img">
+                            alt="Oak Lodge Kitchen Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Sleek bespoke kitchenette with induction hob, integrated
                             fridge-freezer, and solid counters.</div>
                     </div>
@@ -236,7 +236,7 @@
                 <div class="gl-tab-panel" id="tab-shower">
                     <div class="gl-panel-image-wrap">
                         <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-washroom.png') }}"
-                            alt="Garden Studio Shower Room Render" class="gl-panel-img">
+                            alt="Oak Lodge Shower Room Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Fully fitted shower room with durable Aquapanel finish,
                             instant hot water, and black fixtures.</div>
                     </div>
@@ -246,7 +246,7 @@
                 <div class="gl-tab-panel" id="tab-bedroom">
                     <div class="gl-panel-image-wrap">
                         <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-bedroom.png') }}"
-                            alt="Garden Studio Bedroom Layout" class="gl-panel-img">
+                            alt="Oak Lodge Bedroom Layout" class="gl-panel-img">
                         <div class="gl-panel-caption">Multi-functional open plan layout that accommodates a full
                             double-bed setup comfortably.</div>
                     </div>
@@ -256,7 +256,7 @@
                 <div class="gl-tab-panel" id="tab-external">
                     <div class="gl-panel-image-wrap">
                         <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-external.png') }}"
-                            alt="Garden Studio External Twilight Render" class="gl-panel-img">
+                            alt="Oak Lodge External Twilight Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Contemporary external appearance with vertical cladding and
                             matching anthracite double doors.</div>
                     </div>
@@ -272,7 +272,7 @@
             <div class="gl-gallery-grid wa-fadeInUp">
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-living.png') }}" class="gl-gallery-item wa-fadeInUp"
-                    data-fancybox="garden-gallery" data-caption="Garden Studio Cozy Living Area">
+                    data-fancybox="garden-gallery" data-caption="Oak Lodge Cozy Living Area">
                     <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-living.png') }}" alt="Living Room Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
@@ -297,7 +297,7 @@
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-external.png') }}" class="gl-gallery-item wa-fadeInUp"
-                    data-fancybox="garden-gallery" data-caption="The Garden Studio External Twilight View">
+                    data-fancybox="garden-gallery" data-caption="Oak Lodge External Twilight View">
                     <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-external.png') }}" alt="External Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
@@ -478,7 +478,7 @@
                         <h2 class="gl-benefits-title wa-split-right wa-capitalize">Oak Lodge</h2>
                         <p class="gl-benefits-text wa-fadeInUp">
                             <b>
-                                9m x 4m Open-Plan Granny Annexe £88,350 - Turnkey
+                                9m x 4m One Bedroom Granny Annexe £88,350 - Turnkey
                             </b>
                         </p>
                         <p class="gl-benefits-text wa-fadeInUp">
@@ -523,7 +523,7 @@
                                     <h4>OLDER FAMILY MEMBERS</h4>
                                 </div>
                                 <P>
-                                    The Garden Studio is an excellent solution for:
+                                    Oak Lodge is an excellent solution for:
                                 </P>
                                 <ul class="gl-perfect-list">
                                     <li><i class="fa-solid fa-check"></i> Elderly parents wanting to remain close to family whilst maintaining independence</li>
@@ -572,7 +572,7 @@
                     <div class="gl-glazing-details wa-fadeInUp">
                         <h2 class="gl-glazing-title wa-split-right wa-capitalize">EXTERNAL APPEARANCE & GLAZING</h2>
                         <p class="gl-glazing-desc wa-fadeInUp">
-                            The Garden Studio has been designed with a clean contemporary appearance which blends
+                            Oak Lodge has been designed with a clean contemporary appearance which blends
                             beautifully into both modern and traditional garden settings.
                         </p>
 
@@ -619,9 +619,9 @@
                             <a href="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-card-img.png') }}"
                                 class="gl-external-fancybox"
                                 data-fancybox="external-gallery"
-                                data-caption="Garden Studio External Glazing Setup">
+                                data-caption="Oak Lodge External Glazing Setup">
                                 <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-card-img.png') }}"
-                                    alt="Garden Studio External Glazing Setup" class="gl-img-fluid glazing-img rounded">
+                                    alt="Oak Lodge External Glazing Setup" class="gl-img-fluid glazing-img rounded">
                             </a>
                         </div>
 
@@ -733,7 +733,7 @@
                 </div>
                 <div class="gl-cta-content wa-fadeInUp">
                     <div class="gl-bottom-tile-para d-flex flex-column wa-fadeInUp">
-                        <h2 class="gl-cta-title wa-split-right wa-capitalize">Could The Garden Studio Work In Your Garden?</h2>
+                        <h2 class="gl-cta-title wa-split-right wa-capitalize">Could Oak Lodge Work In Your Garden?</h2>
                         <p class="gl-cta-desc wa-fadeInUp">Book a free consultation and explore whether this compact annexe design
                             could work for your family and lifestyle.</p>
                     </div>
