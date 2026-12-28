@@ -54,7 +54,7 @@ Our Expert Team | ANX Builds
     <section class="bs-team-details-area py-lg-5 py-4">
         <div class="container bs-container-1">
             <div class="meet-experts-div text-center mb-lg-5 mb-4">
-                <h2 class="bs-sec-title-4 title wa-split-right wa-capitalize mb-md-3 mb-3" data-cursor="-opaque">Meet The Experts</h2>
+                <h1 class="bs-sec-title-4 title wa-split-right wa-capitalize mb-md-3 mb-3" data-cursor="-opaque">Meet The Experts</h1>
                 <p class="bs-p-4 disc wa-fadeInUp">
                     Discover the brilliant minds behind our bespoke garden annexes. Our team combines decades of experience in architecture, design, and construction.
                 </p>

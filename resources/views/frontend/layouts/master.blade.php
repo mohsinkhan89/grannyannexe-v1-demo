@@ -12,7 +12,7 @@
         <meta charset="utf-8">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="robots" content="index,follow,max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+        <meta name="robots" content="@yield('robots', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1')">
         <meta property="og:url" content="{{ url()->current() }}">
         <meta property="og:site_name" content="{{ ucwords(config('app.name')) }}">
         <meta property="og:locale" content="en_GB">
@@ -20,6 +20,22 @@
         <meta name="twitter:domain" content="{{ request()->getHost() }}">
         <meta name="google-site-verification" content="7jsJ9BEJBapcGl6N2himlwljiOVnIZBqw5yvxnfudh8">
         @yield('metas')
+        @unless(strpos($__env->yieldContent('metas'), 'og:title') !== false)
+            <meta property="og:title" content="{{ trim($__env->yieldContent('title')) }}">
+            <meta name="twitter:title" content="{{ trim($__env->yieldContent('title')) }}">
+        @endunless
+        @unless(strpos($__env->yieldContent('metas'), 'og:description') !== false)
+            @php(preg_match('/name="description"\s+content="([^"]*)"/', $__env->yieldContent('metas'), $descriptionMatch))
+            @if(isset($descriptionMatch[1]))
+                <meta property="og:description" content="{{ html_entity_decode($descriptionMatch[1], ENT_QUOTES, 'UTF-8') }}">
+                <meta name="twitter:description" content="{{ html_entity_decode($descriptionMatch[1], ENT_QUOTES, 'UTF-8') }}">
+            @endif
+        @endunless
+        @unless(strpos($__env->yieldContent('metas'), 'og:image') !== false)
+            <meta property="og:image" content="{{ $socialImage ?? \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp') }}">
+            <meta name="twitter:image" content="{{ $socialImage ?? \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp') }}">
+            <meta name="twitter:card" content="summary_large_image">
+        @endunless
         <style>.h-card { display: none !important; }</style>
 
         <title>@yield('title')</title>
@@ -41,17 +57,7 @@
         @yield('pixel-code')
 
 
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtm.js?id=G-4ZHTHG51SF"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-        </script>
 
-        <!-- Google Tag Manager (noscript) -->
-        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54RDC35J" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-        <!-- End Google Tag Manager (noscript) -->
 
         <link rel="apple-touch-icon" sizes="57x57" href="{{url('frontend/assets/img/favicon/apple-icon-57x57.png')}}">
         <link rel="apple-touch-icon" sizes="60x60" href="{{url('frontend/assets/img/favicon/apple-icon-60x60.png')}}">
@@ -92,15 +98,17 @@
         <link rel="stylesheet" href="{{url('frontend/assets/css/cookie.css')}}?ref={{ setting('site.css') }}">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css">
         {{-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css"> --}}
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
         <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
         <!-- Link Swiper's CSS -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+        @if(request()->routeIs('index'))
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+        @endif
         @include('frontend.inc.whatsapp', ['stylesOnly' => true])
         @yield('css')
     </head>
 
     <body class="bs-home-4">
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54RDC35J" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         @yield('schema')
         <noscript><img height="1" width="1" style="display:none"
             src="https://www.facebook.com/tr?id={{ setting("site.meta_pixel_code") }}&ev=PageView&noscript=1"
@@ -302,7 +310,7 @@
 		<!-- all-JS-link-here -->
         <script src="{{url('frontend/assets/js/jquery-3.7.1.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/bootstrap.bundle.min.js')}}"></script>
-        <script defer src="{{url('frontend/assets/js/swiper-bundle.min.js')}}"></script>
+        <script @if(request()->routeIs('index')) defer @endif src="{{url('frontend/assets/js/swiper-bundle.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/wow.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/magnific-popup.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/SplitText.min.js')}}"></script>
@@ -314,7 +322,9 @@
         <script defer src="{{url('frontend/assets/js/ScrollTrigger.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/main.js')}}?ref={{ setting('site.js') }}"></script>
         <script defer src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        @if(request()->routeIs('index'))
+            <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        @endif
         <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
         <script>
             window.addEventListener('load', function() {

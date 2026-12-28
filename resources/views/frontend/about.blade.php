@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/illus/star-shape.webp'))
     <meta name="title" content="Garden Granny Annexe UK Experts | About ANX Builds">
     <meta name="description"
         content="Garden granny annexe UK specialists at ANX Builds. Learn about our team, values and quality led builds. Speak to us today for a free quote. Book a consultation.">
@@ -66,8 +67,8 @@
     <!-- breadcrumb-start -->
     <section class="breadcrumb-area wa-p-relative">
         <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-            <img class="wa-parallax-img" title="breadcrumb-about" loading="lazy" decoding="async"
-                src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-about.webp') }}" alt="breadcrumb-about">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-about.webp'), false, '100vw', true) !!} class="wa-parallax-img" title="breadcrumb-about"
+                src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-about.webp') }}" alt="breadcrumb-about">
         </div>
 
         <div class="container bs-container-1">
@@ -99,7 +100,7 @@
             <div class="bs-about-1-sec-title mb-30 mb-md-3">
                 {{-- <h6 class="bs-subtitle-1 wa-split-clr wa-capitalize">
                     <span class="icon">
-                        <img title="star-shape" src="{{url('frontend/assets/img/illus/star-shape.webp')}}" alt="star-shape">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/star-shape.webp'), true, '100vw') !!} title="star-shape" src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/star-shape.webp') }}" alt="star-shape">
                     </span>
                     About Us
                 </h6> --}}
@@ -115,8 +116,8 @@
                     <div class="swiper-slide">
                         <div class="bs-about-1-item wa-fix ">
                             <a href="{{ url('frontend/assets/img/about/01.webp') }}" class="popup-img wa-img-cover">
-                                <img title="about img" loading="lazy" decoding="async"
-                                    src="{{ url('frontend/assets/img/about/01.webp') }}" alt="about img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/01.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="about img"
+                                    src="{{ \App\Support\Seo::asset('frontend/assets/img/about/01.webp') }}" alt="about img">
                             </a>
                         </div>
                     </div>
@@ -125,8 +126,8 @@
                     <div class="swiper-slide">
                         <div class="bs-about-1-item wa-fix ">
                             <a href="{{ url('frontend/assets/img/about/02.webp') }}" class="popup-img wa-img-cover">
-                                <img title="about second img" loading="lazy" decoding="async"
-                                    src="{{ url('frontend/assets/img/about/02.webp') }}" alt="about second img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/02.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="about second img"
+                                    src="{{ \App\Support\Seo::asset('frontend/assets/img/about/02.webp') }}" alt="about second img">
                             </a>
                         </div>
                     </div>
@@ -135,8 +136,8 @@
                     <div class="swiper-slide">
                         <div class="bs-about-1-item wa-fix ">
                             <a href="{{ url('frontend/assets/img/about/03.webp') }}" class="popup-img wa-img-cover">
-                                <img title="about third img" loading="lazy" decoding="async"
-                                    src="{{ url('frontend/assets/img/about/03.webp') }}" alt="about third img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/03.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="about third img"
+                                    src="{{ \App\Support\Seo::asset('frontend/assets/img/about/03.webp') }}" alt="about third img">
                             </a>
                         </div>
                     </div>
@@ -206,8 +207,8 @@
                         </div>
                     </div>
                     <div class="mat-img">
-                        <img loading="lazy" decoding="async"
-                            src="{{ url('frontend/assets/img/mat-biddle/mat-biddle.webp') }}" title="Matt Biddle"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/mat-biddle/mat-biddle.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!}
+                            src="{{ \App\Support\Seo::asset('frontend/assets/img/mat-biddle/mat-biddle.webp') }}" title="Matt Biddle"
                             alt="Matt Biddle">
                     </div>
                 </div>
@@ -248,8 +249,8 @@
                             </div>
                         </div>
                         <div class="mat-img">
-                            <img loading="lazy" decoding="async"
-                                src="{{ url('frontend/assets/img/mat-biddle/mat-biddle.webp') }}" title="Matt Biddle"
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/mat-biddle/mat-biddle.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!}
+                                src="{{ \App\Support\Seo::asset('frontend/assets/img/mat-biddle/mat-biddle.webp') }}" title="Matt Biddle"
                                 alt="Matt Biddle">
                         </div>
                     </div>
@@ -328,14 +329,14 @@
 
     <div class="bs-video-4-area">
         <div class="bs-video-4-content wa-p-relative wa-fix wa-img-cover">
-            <img class="wa-parallax-img" title="v4-img-1-updated" loading="lazy" decoding="async"
-                src="{{ url('frontend/assets/img/video/v4-img-1-updated.webp') }}" alt="v4-img-1-updated">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/video/v4-img-1-updated.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} class="wa-parallax-img" title="v4-img-1-updated"
+                src="{{ \App\Support\Seo::asset('frontend/assets/img/video/v4-img-1-updated.webp') }}" alt="v4-img-1-updated">
 
             <div class="bs-video-4-text">
                 {{-- <div class="bs-video-4-marquee-active"> --}}
                 {{-- <h4 class="bs-h-1 bs-video-4-text-item wa-split-text">The Granny Annexe Company</h4> --}}
                 <div class="banner-logo">
-                    <img src="{{ url('storage') }}/{{ setting('site.logo') }}" title="Company Logo"
+                    <img {!! \App\Support\Seo::imageAttributes(url('storage/' . setting('site.logo')), true, '100vw') !!} src="{{ \App\Support\Seo::image(setting('site.logo')) }}" title="Company Logo"
                         alt="Company Logo">
                     {{-- <img title="Logo" loading="lazy" decoding="async" src="{{ url('storage') }}/{{ setting('site.logo') }}" alt="Logo"> --}}
                 </div>
@@ -360,8 +361,8 @@
                                 <h5 class="bs-subtitle-4 bs-choose-4-subtitle">
                                     <span class="text">WHY CHOOSE US</span>
                                     <span class="icon">
-                                        <img title="subtitle-4-icon-2" loading="lazy" decoding="async"
-                                            src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}"
+                                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="subtitle-4-icon-2"
+                                            src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}"
                                             title="subtitle-4-icon-2" alt="subtitle-4-icon-2">
                                     </span>
                                 </h5>

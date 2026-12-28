@@ -1,7 +1,7 @@
 <!-- services-start -->
 <section class="bs-services-4-area py-lg-5 py-md-4 py-5 wa-fix " data-background="{{url('frontend/assets/img/services/s4-bg.webp')}}">
     {{-- <div class="bs-services-4-img wa-fix wa-img-cover wa-slideInLeft">
-        <img src="{{url('frontend/assets/img/services/sevice-small-img.png')}}" alt="">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/services/sevice-small-img.png'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/services/sevice-small-img.png') }}" alt="">
     </div> --}}
     <div class="container bs-container-2">
         <div class="bs-subtitle-4 bs-services-4-subtitle">

@@ -17,7 +17,8 @@
             "name": "Accessible Garden Annexes",
             "provider": {
                 "@type": "Organization",
-                "name": "The Granny Annexe Company"
+                "@id":"https://www.grannyannexecompany.co.uk/#organization",
+        "name": "The Granny Annexe Company"
             },
             "serviceType": "Accessible Garden Annexe Design and Installation"
         }

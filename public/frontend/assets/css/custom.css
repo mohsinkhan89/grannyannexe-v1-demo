@@ -10248,6 +10248,8 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
 }
 
 .gl-page .gl-spec-slider .gl-spec-col {
+    /* Keep each specification heading above its list, not in the shared slide flex row. */
+    display: block;
     height: auto;
     min-height: 100%;
     cursor: default;

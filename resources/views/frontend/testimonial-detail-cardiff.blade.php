@@ -1,18 +1,19 @@
 @extends('frontend.layouts.master')
 
-@section('title', '9m x 6m Accessible Luxury Granny Annexe - Client Handover | The Granny Annexe Company')
+@section('title', '9m x 6m Accessible Luxury Granny Annexe')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/testimonials/cardiff-accessible-annexe.jpg'))
     <meta name="description" content="Discover this 54m² accessible luxury granny annexe with a pitched roof, low-threshold bifold doors, access ramp and accessible wet room.">
 @endsection
 
 @section('content')
     <section class="anx-story-detail-hero">
-        <img src="{{ url('frontend/assets/testimonials/cardiff-accessible-annexe.jpg') }}" alt="9m x 6m accessible luxury granny annexe in Cardiff" class="anx-story-detail-hero__image">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/cardiff-accessible-annexe.jpg'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/cardiff-accessible-annexe.jpg') }}" alt="9m x 6m accessible luxury granny annexe in Cardiff" class="anx-story-detail-hero__image">
         <div class="anx-story-detail-hero__overlay"></div>
         <div class="container bs-container-1 anx-story-detail-hero__content">
             <span class="anx-eyebrow anx-eyebrow--light">Real client experience</span>
-            <h1>9m x 6m Accessible Luxury Granny Annexe - Client Handover</h1>
+            <h1>9m x 6m Accessible Luxury Granny Annexe</h1>
             <p>Discover this beautifully designed 54m² bespoke granny annexe, featuring an attractive pitched roof, contemporary finishes, 3m bifold doors and thoughtful accessibility features.</p>
             <button type="button" class="anx-story-detail__play js-anx-story" data-video="https://www.youtube.com/embed/AIauVVhyAy8?autoplay=1&amp;rel=0"><span><i class="fa-solid fa-play"></i></span> Watch the client story</button>
         </div>
@@ -22,7 +23,7 @@
         <div class="container bs-container-2">
             <div class="anx-story-detail-main__grid">
                 <div class="anx-story-detail-main__copy">
-                    <h5 class="bs-subtitle-4"><span class="text">Accessible garden living</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+                    <h5 class="bs-subtitle-4"><span class="text">Accessible garden living</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
                     <h2 class="bs-sec-title-4">Accessibility, comfort and contemporary style</h2>
                     <p>This impressive 9m x 6m luxury granny annexe demonstrates how bespoke garden accommodation can combine attractive architectural design with thoughtful accessibility features, creating a comfortable and practical living environment.</p>
                     <p>With an external footprint of approximately 54m², the purpose-designed accommodation is particularly well suited to families exploring multi-generational living or additional accommodation for elderly relatives.</p>
@@ -43,7 +44,7 @@
 
     <section class="anx-story-specs">
         <div class="container bs-container-2">
-            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
             <div class="anx-story-specs__heading"><h2 class="bs-sec-title-4">Key features of this luxury granny annexe</h2><p class="bs-p-4">A generous, purpose-designed home balancing independent living, accessibility and a warm residential character.</p></div>
             <div class="anx-story-specs__grid">
                 <article><span>01</span><div><h3>Dimensions</h3><p>9m x 6m, providing approximately 54m² of external footprint.</p></div></article>
@@ -95,7 +96,7 @@
     <section class="anx-story-detail-video">
         <div class="container bs-container-2">
             <div class="anx-story-detail-video__heading"><span class="anx-eyebrow">Watch our client handover</span><h2>Explore the finished accessible garden annexe</h2><p>Join Matt as he hands over this stunning annexe to our clients and explores how bespoke design and practical accessibility features create a comfortable, welcoming living space.</p></div>
-            <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/AIauVVhyAy8?autoplay=1&amp;rel=0" aria-label="Play the Cardiff client handover"><img src="{{ url('frontend/assets/testimonials/cardiff-accessible-annexe.jpg') }}" alt="Cardiff accessible luxury granny annexe client handover"><span><i class="fa-solid fa-play"></i></span></button>
+            <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/AIauVVhyAy8?autoplay=1&amp;rel=0" aria-label="Play the Cardiff client handover"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/cardiff-accessible-annexe.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/cardiff-accessible-annexe.jpg') }}" alt="Cardiff accessible luxury granny annexe client handover"><span><i class="fa-solid fa-play"></i></span></button>
         </div>
     </section>
 

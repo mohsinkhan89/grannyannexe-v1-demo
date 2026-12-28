@@ -20,7 +20,9 @@ class AddRobotsTagHeader
 
         $response->headers->set(
             'X-Robots-Tag',
-            'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+            $request->is('thank-you/*', 'contact/token', 'admin', 'admin/*') || $response->getStatusCode() >= 400
+                ? 'noindex, follow'
+                : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
         );
 
         return $response;

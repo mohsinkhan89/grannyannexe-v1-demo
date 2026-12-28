@@ -4,145 +4,28 @@
 
 @section('metas')
     @php
-        $socialImage = url('storage/' . str_replace('\\', '/', $blogDetail->blog_img ?: $blogDetail->detail_banner));
+        $socialImage = \App\Support\Seo::image($blogDetail->blog_img ?: $blogDetail->detail_banner);
     @endphp
-    <meta name="title" content="{{ ucwords($blogDetail->meta_title) }}">
-    <meta name="description" content="{{ $blogDetail->meta_description }}">
-    <meta property="og:title" content="{{ ucwords($blogDetail->meta_title) }}">
-    <meta property="og:description" content="{{ $blogDetail->meta_description }}">
+    <meta name="title" content="{{ ($blogDetail->meta_title ?: $blogDetail->title) }}">
+    <meta name="description" content="{{ \App\Support\Seo::summary($blogDetail) }}">
+    <meta property="og:title" content="{{ ($blogDetail->meta_title ?: $blogDetail->title) }}">
+    <meta property="og:description" content="{{ \App\Support\Seo::summary($blogDetail) }}">
     <meta property="og:image" content="{{ $socialImage }}">
     <meta property="og:image:secure_url" content="{{ $socialImage }}">
     <meta property="og:image:alt" content="{{ $blogDetail->title }}">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{ ucwords($blogDetail->meta_title) }}">
-    <meta name="twitter:description" content="{{ $blogDetail->meta_description }}">
+    <meta name="twitter:title" content="{{ ($blogDetail->meta_title ?: $blogDetail->title) }}">
+    <meta name="twitter:description" content="{{ \App\Support\Seo::summary($blogDetail) }}">
     <meta name="twitter:image" content="{{ $socialImage }}">
     <meta name="twitter:image:alt" content="{{ $blogDetail->title }}">
 @endsection
 
 @section('schema')
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@graph": [
-                {
-                "@type": "WebPage",
-                "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#webpage",
-                "url": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth",
-                "name": "Could a Granny Annexe Help Preserve Your Family's Wealth?",
-                "description": "Discover how a granny annexe can help preserve your family's wealth by reducing care costs, protecting assets, increasing property value, and supporting independent living.",
-                "inLanguage": "en-GB",
-                "isPartOf": {
-                    "@id": "https://www.grannyannexecompany.co.uk/#website"
-                },
-                "breadcrumb": {
-                    "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#breadcrumb"
-                },
-                "primaryImageOfPage": {
-                    "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#primaryimage"
-                }
-                },
-                {
-                "@type": "BlogPosting",
-                "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#article",
-                "mainEntityOfPage": {
-                    "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#webpage"
-                },
-                "headline": "Could a Granny Annexe Help Preserve Your Family's Wealth?",
-                "description": "Discover how a granny annexe can help preserve your family's wealth by reducing care costs, protecting assets, increasing property value, and supporting independent living.",
-                "articleSection": "Granny Annexe Advice",
-                "inLanguage": "en-GB",
-                "url": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth",
-                "datePublished": "2026-07-03",
-                "dateModified": "2026-07-03",
-                "author": {
-                    "@id": "https://www.grannyannexecompany.co.uk/#organization"
-                },
-                "publisher": {
-                    "@id": "https://www.grannyannexecompany.co.uk/#organization"
-                },
-                "image": {
-                    "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#primaryimage"
-                },
-                "about": [
-                    {
-                    "@type": "Thing",
-                    "name": "Granny Annexe"
-                    },
-                    {
-                    "@type": "Thing",
-                    "name": "Family Wealth Preservation"
-                    },
-                    {
-                    "@type": "Thing",
-                    "name": "Independent Living"
-                    },
-                    {
-                    "@type": "Thing",
-                    "name": "Care Costs"
-                    },
-                    {
-                    "@type": "Thing",
-                    "name": "Property Value"
-                    },
-                    {
-                    "@type": "Thing",
-                    "name": "Multi-Generational Living"
-                    }
-                ],
-                "keywords": [
-                    "granny annexe",
-                    "granny annex",
-                    "family wealth",
-                    "wealth preservation",
-                    "care costs",
-                    "property value",
-                    "garden annexe",
-                    "elderly care",
-                    "independent living",
-                    "care home alternative",
-                    "multi-generational living",
-                    "annexe planning"
-                ]
-                },
-                {
-                "@type": "ImageObject",
-                "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#primaryimage",
-                "url": "https://www.grannyannexecompany.co.uk/wp-content/uploads/2026/07/could-a-granny-annexe-help-preserve-your-familys-wealth.jpg",
-                "contentUrl": "https://www.grannyannexecompany.co.uk/wp-content/uploads/2026/07/could-a-granny-annexe-help-preserve-your-familys-wealth.jpg",
-                "caption": "Could a Granny Annexe Help Preserve Your Family's Wealth?"
-                },
-                {
-                "@type": "BreadcrumbList",
-                "@id": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth/#breadcrumb",
-                "itemListElement": [
-                    {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://www.grannyannexecompany.co.uk/"
-                    },
-                    {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Blog",
-                    "item": "https://www.grannyannexecompany.co.uk/blog/"
-                    },
-                    {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Could a Granny Annexe Help Preserve Your Family's Wealth?",
-                    "item": "https://www.grannyannexecompany.co.uk/blog/could-a-granny-annexe-help-preserve-your-familys-wealth"
-                    }
-                ]
-                }
-            ]
-        }
-    </script>
+<script type="application/ld+json">{!! \App\Support\Seo::json(\App\Support\Seo::article($blogDetail)) !!}</script>
 @endsection
 
 @section('title')
-    {{ ucwords($blogDetail->meta_title) }}
+    {{ ($blogDetail->meta_title ?: $blogDetail->title) }}
 @endsection
 
 @section('css')
@@ -152,8 +35,8 @@
     <!-- breadcrumb-start -->
     <section class="breadcrumb-area has-blog-details wa-p-relative">
         <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-            <img class="wa-parallax-img" title="breadcrumb-blog-detail"
-                src="{{ url('storage') }}/{{ $blogDetail->detail_banner }}" alt="breadcrumb-blog-detail">
+            <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $blogDetail->detail_banner), false, '100vw') !!} class="wa-parallax-img" title="breadcrumb-blog-detail"
+                src="{{ \App\Support\Seo::image($blogDetail->detail_banner) }}" alt="breadcrumb-blog-detail">
         </div>
 
         <div class="container bs-container-1">
@@ -174,7 +57,7 @@
                     <div class="col-lg-8">
                         <!-- left-item -->
                         <div class="bs-blog-page-2-left">
-                            {!! $blogDetail->description !!}
+                            {!! \App\Support\Seo::contentImages(\App\Support\Seo::content($blogDetail->description)) !!}
 
 
                             @if ($blogDetail->faqs->count())
@@ -233,9 +116,9 @@
                                     @foreach ($popularblogs as $popular)
                                         <div class="bs-sidebar-blog-single">
                                             <div class="item-img wa-img-cover wa-fix">
-                                                <img src="{{ url('storage/' . str_replace('\\', '/', $popular->home_card_img)) }}"
+                                                <img {!! \App\Support\Seo::imageAttributes(url('storage/' . str_replace('\\', '/', $popular->home_card_img)), true, '100vw') !!} src="{{ \App\Support\Seo::asset('storage/' . str_replace('\\', '/', $popular->home_card_img)) }}"
                                                     title="{{ $popular->title }}" alt="{{ $popular->title }}">
-                                                {{-- <img title="{{ ucwords($popular->title) }}" src="{{ url('storage/' . $popular->home_card_img) }}" alt="{{ $popular->title }}"> --}}
+                                                {{-- <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $popular->home_card_img), true, '100vw') !!} title="{{ ucwords($popular->title) }}" src="{{ \App\Support\Seo::asset('storage/' . $popular->home_card_img) }}" alt="{{ $popular->title }}"> --}}
                                             </div>
                                             <div class="content">
                                                 <h4 class="bs-h-4 title text-ellipsis-2">

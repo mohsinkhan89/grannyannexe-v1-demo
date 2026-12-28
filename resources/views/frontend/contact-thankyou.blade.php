@@ -9,8 +9,10 @@
     <meta name="twitter:description" content="Garden granny annexe UK experts at ANX Builds. Contact our team for pricing, advice or a free consultation. Speak to us today and start your project with confidence.">
 @endsection
 
-@section('title')
+@section('robots', 'noindex,follow')
 
+@section('title')
+Thank You | The Granny Annexe Company
 @endsection
 
 @section('css')

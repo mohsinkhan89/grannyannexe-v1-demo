@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/hero-section-img-new.png'))
     <meta name="title" content="The Willow Lodge – 8m x 4m One Bedroom Granny Annexe">
     <meta name="description"
         content="Explore The Willow Lodge, our 8m x 4m one-bedroom granny annexe. Fully insulated, turnkey steel frame garden rooms built to BS3632 residential standards with triple glazing included.">
@@ -23,6 +24,7 @@
 
         "provider":{
         "@type":"Organization",
+        "@id":"https://www.grannyannexecompany.co.uk/#organization",
         "name":"The Granny Annexe Company"
         },
 
@@ -93,7 +95,7 @@
                     <div class="col-lg-7 col-md-12">
                         <div class="gl-hero-image-container wa-fadeInRight">
                             <div class="gl-hero-image-wrapper wa-fadeInUp">
-                                <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/hero-section-img-new.png') }}"
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/hero-section-img-new.png'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/hero-section-img-new.png') }}"
                                     alt="The Willow Lodge Annexe Exterior Render" class="gl-img-fluid">
                             </div>
                         </div>
@@ -196,11 +198,11 @@
                             <div class="gl-floorplan-vector-container">
                                 <div class="gl-floorplan-card">
                                     <div class="img">
-                                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/floorplan-map.webp') }}"
+                                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/floorplan-map.webp'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/floorplan-map.webp') }}"
                                             alt="">
                                     </div>
                                     <div class="img floorplan-details">
-                                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/floorplan-details-new-01.png') }}"
+                                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/floorplan-details-new-01.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/floorplan-details-new-01.png') }}"
                                             alt="">
                                     </div>
                                 </div>
@@ -212,7 +214,7 @@
                 <!-- Tab 3: Living Area (Generated image) -->
                 <div class="gl-tab-panel" id="tab-living">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-living.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}"
                             alt="Willow Lodge Living Area Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Warm, bright, and highly insulated living quarters customized
                             with real wood floors.</div>
@@ -222,7 +224,7 @@
                 <!-- Tab 4: Kitchen (Generated image) -->
                 <div class="gl-tab-panel" id="tab-kitchen">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}"
                             alt="Willow Lodge Kitchen Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Sleek bespoke kitchenette with induction hob, integrated
                             fridge-freezer, and solid counters.</div>
@@ -232,7 +234,7 @@
                 <!-- Tab 5: Shower Room (Generated image) -->
                 <div class="gl-tab-panel" id="tab-shower">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}"
                             alt="Willow Lodge Shower Room Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Fully fitted shower room with durable Aquapanel finish,
                             instant hot water, and black fixtures.</div>
@@ -242,7 +244,7 @@
                 <!-- Tab 6: Bedroom View (Premium Unsplash image) -->
                 <div class="gl-tab-panel" id="tab-bedroom">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
                             alt="Willow Lodge Bedroom Layout" class="gl-panel-img">
                         <div class="gl-panel-caption">Multi-functional open plan layout that accommodates a full
                             double-bed setup comfortably.</div>
@@ -252,7 +254,7 @@
                 <!-- Tab 7: External View (Generated image) -->
                 <div class="gl-tab-panel" id="tab-external">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}"
                             alt="Willow Lodge External Twilight Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Contemporary external appearance with vertical cladding and
                             matching anthracite double doors.</div>
@@ -270,32 +272,32 @@
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}" class="gl-gallery-item wa-fadeInUp"
                     data-fancybox="garden-gallery" data-caption="Willow Lodge Cozy Living Area">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}" alt="Living Room Closeup">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-living.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}" alt="Living Room Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}" class="gl-gallery-item wa-fadeInUp"
                     data-fancybox="garden-gallery" data-caption="Fully Customisable Kitchenette">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}" alt="Kitchen Closeup">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}" alt="Kitchen Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}" class="gl-gallery-item wa-fadeInUp"
                     data-fancybox="garden-gallery" data-caption="Spacious Walk-in Shower Cabin">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}" alt="Shower Room Closeup">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}" alt="Shower Room Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
                     class="gl-gallery-item wa-fadeInUp" data-fancybox="garden-gallery" data-caption="Cozy Double Bedroom Layout">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
                         alt="Bedroom Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" class="gl-gallery-item wa-fadeInUp"
                     data-fancybox="garden-gallery" data-caption="The Willow Lodge External Twilight View">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" alt="External Closeup">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" alt="External Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
@@ -594,7 +596,7 @@
                                 class="gl-external-fancybox"
                                 data-fancybox="external-gallery"
                                 data-caption="Willow Lodge External Glazing Setup">
-                                <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-card-img.png') }}"
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-card-img.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-card-img.png') }}"
                                     alt="Willow Lodge External Glazing Setup" class="gl-img-fluid glazing-img rounded">
                             </a>
                         </div>
@@ -605,7 +607,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Wood cladding closeup">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-bedroom.png') }}"
                                         alt="Wood cladding closeup">
                                 </a>
                             </div>
@@ -613,7 +615,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Inside glazing view">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-living.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-living.png') }}"
                                         alt="Inside glazing view">
                                 </a>
                             </div>
@@ -621,7 +623,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Steel frame closeup">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-kitchen.png') }}"
                                         alt="Steel frame closeup">
                                 </a>
                             </div>
@@ -629,7 +631,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Door handle details">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-washroom.png') }}"
                                         alt="Door handle details">
                                 </a>
                             </div>
@@ -703,7 +705,7 @@
         <div class="container-fluid px-0">
             <div class="gl-bottom-cta-wrap shadow-2xl wa-fadeInUp">
                 <div class="gl-cta-inner-bg wa-fadeInUp">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" alt="">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" alt="">
                 </div>
                 <div class="gl-cta-content wa-fadeInUp">
                     <div class="gl-bottom-tile-para d-flex flex-column wa-fadeInUp">

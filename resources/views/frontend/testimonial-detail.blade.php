@@ -1,18 +1,19 @@
 @extends('frontend.layouts.master')
 
-@section('title', '12m x 6m Steel Frame Garden Annexe | The Granny Annexe Company')
+@section('title', '12m x 6m Steel Frame Garden Annexe')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/testimonials/birmingham-12x6-annexe.jpg'))
     <meta name="description" content="Explore this 12m x 6m bespoke steel-frame garden annexe, including its contemporary finishes, full specification and client handover.">
 @endsection
 
 @section('content')
     <section class="anx-story-detail-hero">
-        <img src="{{ url('frontend/assets/testimonials/birmingham-12x6-annexe.jpg') }}" alt="12m x 6m luxury steel frame granny annexe" class="anx-story-detail-hero__image">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/birmingham-12x6-annexe.jpg'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/birmingham-12x6-annexe.jpg') }}" alt="12m x 6m luxury steel frame granny annexe" class="anx-story-detail-hero__image">
         <div class="anx-story-detail-hero__overlay"></div>
         <div class="container bs-container-1 anx-story-detail-hero__content">
             <span class="anx-eyebrow anx-eyebrow--light">Real client experience</span>
-            <h1>12m x 6m Luxury <br> Granny Annexe - Client Handover</h1>
+            <h1>12m x 6m Luxury <br> Granny Annexe</h1>
             <p>Discover this stunning 72m² bespoke luxury garden annexe, finished with contemporary composite cladding, generous bifold doors and complete modern living facilities.</p>
             <button type="button" class="anx-story-detail__play js-anx-story" data-video="https://www.youtube.com/embed/xUhxD-xejOc?autoplay=1&rel=0">
                 <span><i class="fa-solid fa-play"></i></span> Watch the client story
@@ -24,7 +25,7 @@
         <div class="container bs-container-2">
             <div class="anx-story-detail-main__grid">
                 <div class="anx-story-detail-main__copy">
-                    <h5 class="bs-subtitle-4"><span class="text">Bespoke garden living</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+                    <h5 class="bs-subtitle-4"><span class="text">Bespoke garden living</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
                     <h2 class="bs-sec-title-4">A spacious, modern annexe designed for comfortable living</h2>
                     <p>This impressive 12m x 6m luxury garden annexe combines generous living space, contemporary styling and high-quality finishes to create a versatile garden building designed for comfortable, everyday use.</p>
                     <p>With an overall footprint of approximately 72m², it provides valuable additional accommodation within the grounds of an existing property while retaining the privacy and independence of a separate garden space.</p>
@@ -49,7 +50,7 @@
 
     <section class="anx-story-specs">
         <div class="container bs-container-2">
-            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
             <div class="anx-story-specs__heading">
                 <h2 class="bs-sec-title-4">Key features of this luxury garden annexe</h2>
                 <p class="bs-p-4">A complete, carefully specified home with durable external finishes and everything needed for comfortable everyday living.</p>
@@ -87,7 +88,7 @@
         <div class="container bs-container-2">
             <div class="anx-story-detail-video__heading"><span class="anx-eyebrow">Watch our client handover</span><h2>See the finished annexe and hear about the client experience</h2><p>Watch Matt walk through this completed luxury garden annexe with our clients, showcasing the finished building and discussing their experience of the project.</p></div>
             <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/xUhxD-xejOc?autoplay=1&rel=0" aria-label="Play the 12m x 6m steel frame garden annexe story">
-                <img src="{{ url('frontend/assets/testimonials/birmingham-12x6-annexe.jpg') }}" alt="12m x 6m luxury steel frame granny annexe video">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/birmingham-12x6-annexe.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/birmingham-12x6-annexe.jpg') }}" alt="12m x 6m luxury steel frame granny annexe video">
                 <span><i class="fa-solid fa-play"></i></span>
             </button>
         </div>

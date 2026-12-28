@@ -1,10 +1,14 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-services.jpg'))
+    <meta name="description" content="Explore our bespoke steel-frame granny annexe services, from design and planning guidance to construction and turnkey installation across the UK.">
+    <meta property="og:title" content="Granny Annexe Services | The Granny Annexe Company">
+    <meta property="og:description" content="Bespoke steel-frame garden annexes, from design and planning guidance to turnkey installation across the UK.">
 @endsection
 
 @section('title')
-ANX Builds || Services
+Granny Annexe Services | The Granny Annexe Company
 @endsection
 
 @section('css')
@@ -15,7 +19,7 @@ ANX Builds || Services
     <!-- breadcrumb-start -->
     <section class="breadcrumb-area wa-p-relative" >
         <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-            <img class="wa-parallax-img" src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-img.png') }}" title="breadcrumb-img" alt="breadcrumb-img">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-services.jpg'), false, '100vw') !!} class="wa-parallax-img" src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-services.jpg') }}" title="breadcrumb-img" alt="breadcrumb-img">
         </div>
 
         <div class="container bs-container-1">
@@ -36,7 +40,7 @@ ANX Builds || Services
     </section>
     <!-- breadcrumb-end -->
     <!-- work-start -->
-    <div class="bs-work-1-area wa-p-relative pt-lg-0 pt-md-0 pt-0" data-background="{{ url('frontend/assets/img/work/w1-bg-noise-1.png') }}">
+    <div class="bs-work-1-area wa-p-relative pt-lg-0 pt-md-0 pt-0" data-background="{{ url('frontend/assets/img/work/w1-bg-noise-1.webp') }}">
         <div class="container bs-container-1">
             <div class="bs-work-1-wrap">
 
@@ -66,7 +70,7 @@ ANX Builds || Services
                     >
                         <div class="bs-work-1-tabs-item-single">
                             <div class="item-img wa-fix wa-img-cover" data-cursor="-opaque">
-                                <img src="{{ url('storage/' . $service->card_img) }}" title="{{ $service->title }}" alt="{{ $service->title }}">
+                                <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $service->card_img), true, '100vw') !!} src="{{ \App\Support\Seo::asset('storage/' . $service->card_img) }}" title="{{ $service->title }}" alt="{{ $service->title }}">
                             </div>
 
                             <p class="bs-p-1 item-disc">
@@ -89,7 +93,7 @@ ANX Builds || Services
         </div>
 
         <div class="bs-work-1-bg-img wa-fix">
-            <img class="wa-slideInUp" src="{{ url('frontend/assets/img/work/w1-bg-img-1.png') }}" title="Work Img" alt="Work Img">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/work/banner.webp'), true, '100vw') !!} class="wa-slideInUp" src="{{ \App\Support\Seo::asset('frontend/assets/img/work/banner.webp') }}" title="Work Img" alt="Work Img">
         </div>
     </div>
     <!-- work-end -->            

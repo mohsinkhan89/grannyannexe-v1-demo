@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-pricing-new.webp'))
     <meta name="title" content="Garden Granny Annexe UK Prices | ANX Builds Cost Guide">
     <meta name="description" content="Garden granny annexe UK prices and cost breakdown from ANX Builds. Transparent pricing, no hidden fees get your tailored quote today and start planning with confidence.">
     <meta property="og:title" content="Garden Granny Annexe UK Prices | ANX Builds Cost Guide">
@@ -21,7 +22,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
     <!-- breadcrumb-start -->
     <section class="breadcrumb-area wa-p-relative" >
         <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-            <img class="wa-parallax-img" src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-pricing-new.webp') }}" title="breadcrumb-pricing" alt="breadcrumb-pricing">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-pricing-new.webp'), false, '100vw') !!} class="wa-parallax-img" src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-pricing-new.webp') }}" title="breadcrumb-pricing" alt="breadcrumb-pricing">
         </div>
 
         <div class="container bs-container-1">
@@ -571,7 +572,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
 
     <!-- work-start -->
     <section class="bs-work-5-area pricing-builds-section wa-bg-default py-lg-5 py-3" data-background="{{ url('frontend/assets/img/work/w5-bg-img.webp') }}">
-        <div class="container bs-container-2">
+        <div class="container bs-container-1">
 
             <!-- section-title -->
             <div class="bs-work-5-sec-title mb-lg-5 mb-4">
@@ -588,7 +589,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-up">
                     <a href="{{ route('theGardenStudio') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/studio-external.png') }}" title="First Brochures" alt="First Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/studio-external.png') }}" title="First Brochures" alt="First Brochures">
                         </div>
                         <h4 class="bs-h-1 title">5.5m x 4m The Garden Studio</h4>
                         <span class="build-price-badge">FROM £67,000 TURNKEY</span>
@@ -603,7 +604,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-down">
                     <a href="{{ route('theGardenStudioBadroom9x') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/badroom-9x/studio-external.png') }}" title="Second Brochures" alt="Second Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-9x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-9x/studio-external.png') }}" title="Second Brochures" alt="Second Brochures">
                         </div>
                         <h4 class="bs-h-1 title">9m x 4m Oak Lodge</h4>
                         <span class="build-price-badge">FROM £88,350 TURNKEY</span>
@@ -618,7 +619,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-up">
                     <a href="{{ route('theGardenStudioBadroom8x') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-8x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-8x/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
                         </div>
                         <h4 class="bs-h-1 title">8m x 4m The Willow Lodge</h4>
                         <span class="build-price-badge">FROM £83,125 TURNKEY</span>
@@ -632,7 +633,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-down">
                     <a href="{{ route('theGardenStudioBadroomGardenRetreat') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
                         </div>
                         <h4 class="bs-h-1 title">6.5m x 6.5m The Garden Retreat</h4>
                         <span class="build-price-badge">FROM £93,700 TURNKEY</span>
@@ -646,7 +647,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-up">
                     <a href="{{ route('theForeverLodge') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/badroom-forever/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-forever/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-forever/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
                         </div>
                         <h4 class="bs-h-1 title">12m x 6.3m  The Forever Lodge</h4>
                         <span class="build-price-badge">FROM £148,000 Turnkey</span>
@@ -660,7 +661,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-down">
                     <a href="{{ route('theGrandLodge') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/grand-lodge/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/grand-lodge/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/grand-lodge/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
                         </div>
                         <h4 class="bs-h-1 title">13.5m x 6.5m  The Grand Lodge</h4>
                         <span class="build-price-badge">FROM £150,260 Turnkey</span>
@@ -674,7 +675,7 @@ Garden Granny Annexe UK Prices | ANX Builds Cost Guide
                 <div class="bs-work-5-card has-ani-up">
                     <a href="{{ route('theGrandHaven') }}">
                         <div class="bg-img wa-img-cover wa-fix">
-                            <img src="{{ url('frontend/assets/img/garden-living/garden-haven/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/garden-haven/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/garden-haven/studio-external.png') }}" title="Third Brochures" alt="Third Brochures">
                         </div>
                         <h4 class="bs-h-1 title">10m x 4.7m The Garden Haven</h4>
                         <span class="build-price-badge">FROM £98,125 Turnkey</span>

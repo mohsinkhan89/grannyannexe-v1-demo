@@ -13,37 +13,13 @@
 @endsection
 
 @section('schema')
-    <script type="application/ld+json">
-        {
-        "@context":"https://schema.org",
-
-        "@type":"FAQPage",
-
-        "mainEntity":[
-
-            {
-            "@type":"Question",
-            "name":"How much does a granny annexe cost?",
-
-            "acceptedAnswer":{
-            "@type":"Answer",
-            "text":"Cost depends on design, size and specification."
-            }
-            },
-
-            {
-            "@type":"Question",
-            "name":"Do I need planning permission?",
-
-            "acceptedAnswer":{
-            "@type":"Answer",
-            "text":"Requirements vary depending on project type and regulations."
-            }
-            }
-
-            ]
-        }
-    </script>
+<script type="application/ld+json">{!! \App\Support\Seo::json([
+    '@context' => 'https://schema.org', '@type' => 'FAQPage',
+    'mainEntity' => $faqs->map(function ($faq) {
+        return ['@type' => 'Question', 'name' => $faq->question,
+            'acceptedAnswer' => ['@type' => 'Answer', 'text' => $faq->answer]];
+    })->values()->all()
+]) !!}</script>
 @endsection
 
 @section('title')
