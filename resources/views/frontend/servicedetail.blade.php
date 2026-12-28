@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::image($serviceDetails->service_banner))
     <meta name="title" content="{{ ucwords($serviceDetails->meta_title) }}">
     <meta name="description" content="{{ $serviceDetails->meta_description }}">
     <meta property="og:title" content="{{ ucwords($serviceDetails->meta_title) }}">
@@ -10,246 +11,7 @@
 @endsection
 
 @section('schema')
-    <script type="application/ld+json">
-        {
-        "@context":"https://schema.org",
-
-        "@graph":[
-
-            {
-            "@type":"WebPage",
-
-            "@id":"https://www.grannyannexecompany.co.uk/service/purpose-built-garden-annexes-premium-steel-frame-installation#webpage",
-
-            "url":"https://www.grannyannexecompany.co.uk/service/purpose-built-garden-annexes-premium-steel-frame-installation",
-
-            "name":"Purpose Built Garden Annexes: Premium Steel Frame Installation",
-
-            "description":"Premium bespoke steel-frame garden annexe installation service with planning, construction and full project delivery.",
-
-            "isPartOf":{
-            "@id":"https://www.grannyannexecompany.co.uk/#website"
-            }
-            },
-
-            {
-            "@type":"Service",
-
-            "@id":"https://www.grannyannexecompany.co.uk/service/purpose-built-garden-annexes-premium-steel-frame-installation#service",
-
-            "name":"Purpose Built Garden Annexes – Premium Steel Frame Installation",
-
-            "description":"Complete turnkey design and installation of premium steel-frame garden annexes across the UK.",
-
-            "provider":{
-
-            "@type":"Organization",
-
-            "@id":"https://www.grannyannexecompany.co.uk/#org",
-
-            "name":"The Granny Annexe Company",
-
-            "url":"https://www.grannyannexecompany.co.uk/"
-            },
-
-            "serviceType":[
-
-            "Steel Frame Garden Annexe",
-
-            "Garden Annexe Construction",
-
-            "Granny Annexe",
-
-            "Turnkey Build Service",
-
-            "Planning & Installation"
-
-            ],
-
-            "areaServed":{
-
-            "@type":"Country",
-
-            "name":"United Kingdom"
-            },
-
-            "hasOfferCatalog":{
-
-            "@type":"OfferCatalog",
-
-            "name":"Included Services",
-
-            "itemListElement":[
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Planning Guidance"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Technical Design"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Groundworks"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Steel Frame Installation"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Kitchen Installation"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Bathroom Installation"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Electrical & Plumbing"
-            }
-            },
-
-            {
-            "@type":"Offer",
-            "itemOffered":{
-            "@type":"Service",
-            "name":"Final Handover"
-            }
-            }
-
-            ]
-            },
-
-            "offers":{
-
-            "@type":"Offer",
-
-            "availability":"https://schema.org/InStock",
-
-            "priceCurrency":"GBP"
-            }
-
-            },
-
-            {
-            "@type":"FAQPage",
-
-            "mainEntity":[
-
-            {
-            "@type":"Question",
-
-            "name":"Do I need planning permission for a garden annexe?",
-
-            "acceptedAnswer":{
-
-            "@type":"Answer",
-
-            "text":"Many projects may qualify under applicable routes and support is included during planning stages."
-            }
-
-            },
-
-            {
-            "@type":"Question",
-
-            "name":"What makes steel frame construction different?",
-
-            "acceptedAnswer":{
-
-            "@type":"Answer",
-
-            "text":"Steel frame construction provides durability, structural strength and supports high insulation performance."
-            }
-
-            },
-
-            {
-            "@type":"Question",
-
-            "name":"Is installation included?",
-
-            "acceptedAnswer":{
-
-            "@type":"Answer",
-
-            "text":"The service includes complete delivery from design through final installation."
-            }
-
-            }
-
-            ]
-            },
-
-            {
-            "@type":"BreadcrumbList",
-
-            "itemListElement":[
-
-            {
-            "@type":"ListItem",
-
-            "position":1,
-
-            "name":"Home",
-
-            "item":"https://www.grannyannexecompany.co.uk/"
-            },
-
-            {
-            "@type":"ListItem",
-
-            "position":2,
-
-            "name":"Services",
-
-            "item":"https://www.grannyannexecompany.co.uk/services"
-            },
-
-            {
-            "@type":"ListItem",
-
-            "position":3,
-
-            "name":"Purpose Built Garden Annexes",
-
-            "item":"https://www.grannyannexecompany.co.uk/service/purpose-built-garden-annexes-premium-steel-frame-installation"
-            }
-
-            ]
-            }
-
-            ]
-        }
-        </script>
+<script type="application/ld+json">{!! \App\Support\Seo::json(\App\Support\Seo::service($serviceDetails)) !!}</script>
 @endsection
 
 @section('title')
@@ -280,7 +42,7 @@
                     </p>
                 </div>
                 {{-- <div class="breadcrumb-bg-shape">
-                    <img src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-shape.png') }}" title="breadcrumb-shape" alt="breadcrumb-shape">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-shape.webp'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-shape.webp') }}" title="breadcrumb-shape" alt="breadcrumb-shape">
                 </div> --}}
             </div>
         </div>
@@ -292,7 +54,7 @@
         <div class="container bs-container-1">
             <div class="bs-services-details-content">
                 <div class="service-banner-img mb-lg-5 mb-md-3 mb-2">
-                    <img src="{{ url('storage/' . $serviceDetails->service_banner) }}" title="{{ $serviceDetails->title }}"
+                    <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $serviceDetails->service_banner), true, '100vw') !!} src="{{ \App\Support\Seo::asset('storage/' . $serviceDetails->service_banner) }}" title="{{ $serviceDetails->title }}"
                         alt="{{ ucwords($serviceDetails->title) }}">
                 </div>
 
@@ -870,10 +632,10 @@
     <!-- about-start -->
     <section class="bs-about-5-area why-choose-third wa-fix wa-p-relative py-lg-5 py-5">
         {{-- <div class="bs-about-5-bg-shape">
-            <img src="{{ url('frontend/assets/img/about/a5-bg-shape.webp') }}" title="a5-bg-shape" alt="a5-bg-shape">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/a5-bg-shape.webp'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/about/a5-bg-shape.webp') }}" title="a5-bg-shape" alt="a5-bg-shape">
         </div>
         <div class="bs-about-5-bg-shape-2">
-            <img src="{{ url('frontend/assets/img/about/a5-bg-shape-2.webp') }}" title="a5-bg-shape-2" alt="a5-bg-shape-2">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/a5-bg-shape-2.webp'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/about/a5-bg-shape-2.webp') }}" title="a5-bg-shape-2" alt="a5-bg-shape-2">
         </div> --}}
 
         <div class="container bs-container-1">
@@ -947,16 +709,16 @@
                     </div>
 
                     <div class="bs-about-5-img-1 wa-fix wa-img-cover wa-fadeInUp" data-cursor="-opaque">
-                        <img class="wa-parallax-img" title="First Gallery"
-                            src="{{ url('frontend/assets/img/gallery/01.webp') }}" alt="First Gallery">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/01.webp'), true, '100vw') !!} class="wa-parallax-img" title="First Gallery"
+                            src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/01.webp') }}" alt="First Gallery">
                     </div>
                 </div>
 
                 <!-- right-side -->
                 <div class="bs-about-5-right">
                     <div class="bs-about-5-img-2 wa-fix wa-img-cover wa-fadeInUp" data-cursor="-opaque">
-                        <img class="wa-parallax-img" title="Second Gallery"
-                            src="{{ url('frontend/assets/img/gallery/01.webp') }}" alt="Second Gallery">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/01.webp'), true, '100vw') !!} class="wa-parallax-img" title="Second Gallery"
+                            src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/01.webp') }}" alt="Second Gallery">
                     </div>
 
                     <p class="bs-p-4 disc wa-fadeInUp ms-lg-3 ms-md-2 ms-2">
@@ -1005,8 +767,8 @@
                 </div>
 
                 <div class="bs-testimonial-5-img wa-fix wa-img-cover" data-cursor="-opaque">
-                    <img class="wa-parallax-img" title="steel-frame"
-                        src="{{ url('frontend/assets/img/services/steel-frame.webp') }}" alt="steel-frame">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/services/steel-frame.webp'), true, '100vw') !!} class="wa-parallax-img" title="steel-frame"
+                        src="{{ \App\Support\Seo::asset('frontend/assets/img/services/steel-frame.webp') }}" alt="steel-frame">
                 </div>
 
             </div>
@@ -1284,16 +1046,16 @@
 @section('microformats')
     <div class="h-entry d-none d-md-none d-lg-none">
 
-        <h1 class="p-name">
-        Purpose Built Garden Annexes: Premium Steel Frame Installation
-        </h1>
+        <h2 class="p-name">
+        {{ $serviceDetails->title }}
+        </h2>
 
         <p class="p-summary">
         Premium bespoke steel-frame garden annexes designed and installed across the UK with complete turnkey delivery.
         </p>
 
         <a class="u-url"
-        href="https://www.grannyannexecompany.co.uk/service/purpose-built-garden-annexes-premium-steel-frame-installation">
+        href="https://www.grannyannexecompany.co.uk/service/premium-steel-frame-granny-annexes-designed-for-independent-living">
         View Service
         </a>
 

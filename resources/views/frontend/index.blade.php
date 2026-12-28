@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp'))
     <meta name="title" content="Granny Annexe Builders UK | Custom Garden Annexes Experts">
     <meta name="description"
         content="Looking for granny annexe builders UK? Our expert granny annexe builders UK design & build bespoke, affordable annexes. Fully compliant. Get your free quote today">
@@ -21,19 +22,18 @@
         {
             "@type":"Organization",
 
-            "@id":"https://www.grannyannexecompany.co.uk/#org",
+            "@id":"https://www.grannyannexecompany.co.uk/#organization",
 
             "name":"The Granny Annexe Company",
 
             "url":"https://www.grannyannexecompany.co.uk/",
 
-            "logo":"https://www.grannyannexecompany.co.uk/logo.png",
+            "logo":{!! \App\Support\Seo::json(\App\Support\Seo::image(setting("site.logo"))) !!},
 
             "description":"Premium bespoke garden annexes and granny annexes designed and installed across the UK.",
 
             "telephone":"+44 333 444 0376",
 
-            "email":"[email protected]",
 
             "founder":{
             "@type":"Person",
@@ -61,7 +61,7 @@
             "name":"The Granny Annexe Company",
 
             "publisher":{
-            "@id":"https://www.grannyannexecompany.co.uk/#org"
+            "@id":"https://www.grannyannexecompany.co.uk/#organization"
             }
             },
 
@@ -71,7 +71,7 @@
             "name":"Garden Annexe Design & Build",
 
             "provider":{
-            "@id":"https://www.grannyannexecompany.co.uk/#org"
+            "@id":"https://www.grannyannexecompany.co.uk/#organization"
             },
 
             "serviceType":"Garden Annexe Construction",
@@ -85,7 +85,7 @@
             "name":"Granny Annexe Construction",
 
             "provider":{
-            "@id":"https://www.grannyannexecompany.co.uk/#org"
+            "@id":"https://www.grannyannexecompany.co.uk/#organization"
             },
 
             "serviceType":"Bespoke Granny Annexe"
@@ -97,7 +97,7 @@
             "name":"Garden Studio Installation",
 
             "provider":{
-            "@id":"https://www.grannyannexecompany.co.uk/#org"
+            "@id":"https://www.grannyannexecompany.co.uk/#organization"
             },
 
             "serviceType":"Garden Studio"
@@ -109,7 +109,7 @@
             "name":"Turnkey Annexe Build Service",
 
             "provider":{
-            "@id":"https://www.grannyannexecompany.co.uk/#org"
+            "@id":"https://www.grannyannexecompany.co.uk/#organization"
             },
 
             "serviceType":"Planning To Installation"
@@ -200,7 +200,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/05.jpg') }}"
+                                    <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/05.jpg'), false, '100vw', false, 960) !!} fetchpriority="high" src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/05.jpg') }}"
                                         alt="Hero First Banner">
                                 </div>
                             </div>
@@ -210,7 +210,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero First Banner" src="{{ url('frontend/assets/img/gallery/16.jpg') }}"
+                                    <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/16.jpg'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}"
                                         alt="Hero First Banner">
                                 </div>
                             </div>
@@ -220,7 +220,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/01-new.webp') }}"
+                                    <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/01-new.webp'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp') }}"
                                         alt="Hero First Banner">
                                 </div>
                             </div>
@@ -230,7 +230,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero Second Banner" src="{{ url('frontend/assets/img/hero/03-new.webp') }}"
+                                    <img title="Hero Second Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/03-new.webp'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/03-new.webp') }}"
                                         alt="Hero Second Banner">
                                 </div>
                             </div>
@@ -240,7 +240,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero Third Banner" src="{{ url('frontend/assets/img/hero/04.webp') }}"
+                                    <img title="Hero Third Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/04.webp'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/04.webp') }}"
                                         alt="Hero Third Banner">
                                 </div>
                             </div>
@@ -256,7 +256,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/05.jpg') }}"
+                                <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/05.jpg'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/05.jpg') }}"
                                     alt="Hero First Banner">
                             </div>
                         </div>
@@ -264,7 +264,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero First Banner" src="{{ url('frontend/assets/img/gallery/16.jpg') }}"
+                                <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/16.jpg'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}"
                                     alt="Hero First Banner">
                             </div>
                         </div>
@@ -272,7 +272,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/01-new.webp') }}"
+                                <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/01-new.webp'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp') }}"
                                     alt="Hero First Banner">
                             </div>
                         </div>
@@ -280,7 +280,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero Second Banner" src="{{ url('frontend/assets/img/hero/03-new.webp') }}"
+                                <img title="Hero Second Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/03-new.webp'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/03-new.webp') }}"
                                     alt="Hero Second Banner">
                             </div>
                         </div>
@@ -288,7 +288,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero Third Banner" src="{{ url('frontend/assets/img/hero/04.webp') }}"
+                                <img title="Hero Third Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/04.webp'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/04.webp') }}"
                                     alt="Hero Third Banner">
                             </div>
                         </div>
@@ -316,8 +316,8 @@
                     <a href="#" aria-label="name">Modular Installation</a>
                 </h3>
                 <div class="item-icon">
-                    <img data-cursor="-opaque" title="Build System" loading="lazy" decoding="async"
-                        src="{{ url('frontend/assets/img/core-features/build-system-01.webp') }}" alt="Build System">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/core-features/build-system-01.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} data-cursor="-opaque" title="Build System"
+                        src="{{ \App\Support\Seo::asset('frontend/assets/img/core-features/build-system-01.webp') }}" alt="Build System">
                 </div>
                 <p class="bs-p-4 item-disc second-banner-section-para">
                     <a href="{{ route('process') }}">Our process</a> ensures <a href="{{ route('teamDetails') }}">high-quality craftsmanship</a> delivered in just a matter of weeks.
@@ -330,8 +330,8 @@
                     <a href="#" aria-label="name">Design Your Annexe</a>
                 </h3>
                 <div class="item-icon">
-                    <img data-cursor="-opaque" title="Custom Unique" loading="lazy" decoding="async"
-                        src="{{ url('frontend/assets/img/core-features/custom-unique-01.webp') }}" alt="Custom Unique">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/core-features/custom-unique-01.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} data-cursor="-opaque" title="Custom Unique"
+                        src="{{ \App\Support\Seo::asset('frontend/assets/img/core-features/custom-unique-01.webp') }}" alt="Custom Unique">
                 </div>
                 <p class="bs-p-4 item-disc second-banner-section-para">
                     <a href="{{ route('gallery') }}">Every project reflects</a> your personal style and practical needs, creating a space that feels truly yours.
@@ -344,8 +344,8 @@
                     <a href="#" aria-label="name">Highly insulated</a>
                 </h3>
                 <div class="item-icon">
-                    <img data-cursor="-opaque" title="High Efficincy Build" loading="lazy" decoding="async"
-                        src="{{ url('frontend/assets/img/core-features/cf-4-icon-3-01.webp') }}"
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/core-features/cf-4-icon-3-01.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} data-cursor="-opaque" title="High Efficincy Build"
+                        src="{{ \App\Support\Seo::asset('frontend/assets/img/core-features/cf-4-icon-3-01.webp') }}"
                         alt="High Efficiency Build">
                 </div>
                 <p class="bs-p-4 item-disc second-banner-section-para">
@@ -359,8 +359,8 @@
                     <a href="#" aria-label="name">Engineered Strength</a>
                 </h3>
                 <div class="item-icon">
-                    <img data-cursor="-opaque" title="Engineered" loading="lazy" decoding="async"
-                        src="{{ url('frontend/assets/img/core-features/engineered-01.webp') }}" alt="Engineered">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/core-features/engineered-01.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} data-cursor="-opaque" title="Engineered"
+                        src="{{ \App\Support\Seo::asset('frontend/assets/img/core-features/engineered-01.webp') }}" alt="Engineered">
                 </div>
                 <p class="bs-p-4 item-disc second-banner-section-para">
                     Our
@@ -418,8 +418,8 @@
                 </div> --}}
 
                 <div class="item-img wa-fix wa-img-cover">
-                    <img title="Breadcrumb Blog Detail" loading="lazy" decoding="async"
-                        src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-blog-detail.webp') }}"
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-blog-detail.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="Breadcrumb Blog Detail"
+                        src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-blog-detail.webp') }}"
                         alt="Breadcrumb Blog Detail">
                 </div>
             </div>
@@ -434,7 +434,7 @@
                 <!-- Left: Main Large Image -->
                 <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
                     <div class="comfort-main-img-wrap">
-                        <img src="{{ url('frontend/assets/img/comfort/triple-glazing.png') }}"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/comfort/triple-glazing.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/comfort/triple-glazing.png') }}"
                             alt="Cozy Granny Annexe Living Room" class="img-fluid comfort-main-img">
                     </div>
                 </div>
@@ -478,7 +478,7 @@
                 <div class="col-xl-3 col-md-6 mb-4">
                     <div class="comfort-card">
                         <div class="comfort-card-img-wrap">
-                            <img src="{{ url('frontend/assets/img/comfort/triple-glazing.png') }}"
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/comfort/triple-glazing.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/comfort/triple-glazing.png') }}"
                                 alt="Triple Glazing As Standard" class="comfort-card-img">
                         </div>
                         <div class="comfort-card-body">
@@ -501,7 +501,7 @@
                 <div class="col-xl-3 col-md-6 mb-4">
                     <div class="comfort-card">
                         <div class="comfort-card-img-wrap">
-                            <img src="{{ url('frontend/assets/img/comfort/insulation.jpg') }}"
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/comfort/insulation.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/comfort/insulation.jpg') }}"
                                 alt="Highly Insulated Construction" class="comfort-card-img">
                         </div>
                         <div class="comfort-card-body">
@@ -521,7 +521,7 @@
                 <div class="col-xl-3 col-md-6 mb-4">
                     <div class="comfort-card">
                         <div class="comfort-card-img-wrap">
-                            <img src="{{ url('frontend/assets/img/comfort/energy-efficiency.jpg') }}"
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/comfort/energy-efficiency.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/comfort/energy-efficiency.jpg') }}"
                                 alt="Lower Running Costs" class="comfort-card-img">
                         </div>
                         <div class="comfort-card-body">
@@ -541,7 +541,7 @@
                 <div class="col-xl-3 col-md-6 mb-4">
                     <div class="comfort-card">
                         <div class="comfort-card-img-wrap">
-                            <img src="{{ url('frontend/assets/img/comfort/noise-reduction.jpg') }}"
+                            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/comfort/noise-reduction.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/comfort/noise-reduction.jpg') }}"
                                 alt="Peaceful Living Environment" class="comfort-card-img">
                         </div>
                         <div class="comfort-card-body">
@@ -589,7 +589,7 @@
             <div class="bs-subtitle-4 ">
                 <span class="text">about us</span>
                 <span class="icon">
-                    <img title="Subtitle Svg" src="{{ url('frontend/assets/img/illus/subtitle-4-icon.svg') }}"
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon.svg'), true, '100vw') !!} title="Subtitle Svg" src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon.svg') }}"
                         alt="Subtitle Svg">
                 </span>
             </div>
@@ -618,8 +618,7 @@
                     </div>
 
                     <div class="illus wa-clip-left-right">
-                        <img src="{{ url('frontend/assets/img/about/a4-illus-1.webp') }}" loading="lazy"
-                            decoding="async" title="a4-illus First Img" alt="a4-illus First Img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/a4-illus-1.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/about/a4-illus-1.webp') }}" title="a4-illus First Img" alt="a4-illus First Img">
                     </div>
 
                     <!-- feature -->
@@ -666,13 +665,11 @@
                     </div>
 
                     <div class="bs-about-4-img wa-fix wa-img-cover">
-                        <img class="wa-parallax-img" src="{{ url('frontend/assets/img/about/about-img.webp') }}"
-                            loading="lazy" decoding="async" title="About Img" alt="About Img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/about-img.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} class="wa-parallax-img" src="{{ \App\Support\Seo::asset('frontend/assets/img/about/about-img.webp') }}" title="About Img" alt="About Img">
                     </div>
 
                     <div class="illus-2">
-                        <img src="{{ url('frontend/assets/img/about/a4-illus-2.webp') }}" loading="lazy"
-                            decoding="async" title="a4-illus Second Img" alt="a4-illus Second Img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/about/a4-illus-2.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/about/a4-illus-2.webp') }}" title="a4-illus Second Img" alt="a4-illus Second Img">
                     </div>
                 </div>
             </div>
@@ -683,15 +680,14 @@
     <!-- video-start -->
     <div class="bs-video-4-area">
         <div class="bs-video-4-content wa-p-relative wa-fix wa-img-cover">
-            <img class="wa-parallax-img" src="{{ url('frontend/assets/img/video/v4-img-1-updated.webp') }}"
-                loading="lazy" decoding="async" title="img updated" alt="img updated">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/video/v4-img-1-updated.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} class="wa-parallax-img" src="{{ \App\Support\Seo::asset('frontend/assets/img/video/v4-img-1-updated.webp') }}" title="img updated" alt="img updated">
 
             <div class="bs-video-4-text">
                 {{-- <div class="bs-video-4-marquee-active"> --}}
                 {{-- <h4 class="bs-h-1 bs-video-4-text-item wa-split-text">The Granny Annexe Company</h4> --}}
                 <div class="banner-logo">
-                    {{-- <img src="{{ url('frontend/assets/img/logo/banner-logo.webp') }}" alt="Company Logo"> --}}
-                    <img src="{{ url('storage') }}/{{ setting('site.logo') }}" title="Logo" alt="Logo">
+                    {{-- <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/logo/banner-logo.webp'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/logo/banner-logo.webp') }}" alt="Company Logo"> --}}
+                    <img {!! \App\Support\Seo::imageAttributes(url('storage/' . setting('site.logo')), true, '100vw') !!} src="{{ \App\Support\Seo::image(setting('site.logo')) }}" title="Logo" alt="Logo">
                 </div>
                 {{-- </div> --}}
             </div>
@@ -716,7 +712,7 @@
                             <div class="bs-subtitle-4 bs-choose-4-subtitle">
                                 <span class="text">WHY CHOOSE US</span>
                                 <span class="icon">
-                                    <img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}"
                                         title="subtitle icon second" alt="subtitle icon second">
                                 </span>
                             </div>
@@ -800,7 +796,7 @@
                 <div class="bs-subtitle-4 text-white">
                     <span class="text">project gallery</span>
                     <span class="icon">
-                        <img src="{{ url('frontend/assets/img/illus/subtitle-4-icon.svg') }}" title="subtitle third"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon.svg') }}" title="subtitle third"
                             alt="subtitle third">
                     </span>
                 </div>
@@ -822,7 +818,7 @@
             <div class="anx-home-gallery-grid wa-fadeInUp">
                 <a href="{{ route('gallery') }}" class="gallery-box anx-home-gallery-item is-large wa-img-cover"
                     data-cursor-text="View">
-                    <img src="{{ url('frontend/assets/img/gallery/16.jpg') }}" loading="lazy" decoding="async"
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/16.jpg'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}"
                         title="Garden Annexe Exterior" alt="Garden Annexe Exterior">
                     <div class="gallery-caption">
                         Exterior Design
@@ -830,32 +826,28 @@
                 </a>
                 <a href="{{ route('gallery') }}" class="gallery-box anx-home-gallery-item wa-img-cover"
                     data-cursor-text="View">
-                    <img src="{{ url('frontend/assets/img/gallery/new-second-images/11.jpg') }}" loading="lazy"
-                        decoding="async" title="Exterior Design Drone View" alt="Exterior Design Drone View">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/11.jpg'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/11.jpg') }}" title="Exterior Design Drone View" alt="Exterior Design Drone View">
                     <div class="gallery-caption">
                         Exterior Design Drone View
                     </div>
                 </a>
                 <a href="{{ route('gallery') }}" class="gallery-box anx-home-gallery-item wa-img-cover"
                     data-cursor-text="View">
-                    <img src="{{ url('frontend/assets/img/gallery/new-second-images/15.jpg') }}" loading="lazy"
-                        decoding="async" title="Interior Design" alt="Interior Design">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/15.jpg'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/15.jpg') }}" title="Interior Design" alt="Interior Design">
                     <div class="gallery-caption">
                         Interior Design
                     </div>
                 </a>
                 <a href="{{ route('gallery') }}" class="gallery-box anx-home-gallery-item wa-img-cover"
                     data-cursor-text="View">
-                    <img src="{{ url('frontend/assets/img/gallery/new-second-images/29.jpg') }}" loading="lazy"
-                        decoding="async" title="Kitchen Design" alt="Kitchen Design">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/29.jpg'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/29.jpg') }}" title="Kitchen Design" alt="Kitchen Design">
                     <div class="gallery-caption">
                         Kitchen Design
                     </div>
                 </a>
                 <a href="{{ route('gallery') }}" class="gallery-box anx-home-gallery-item wa-img-cover"
                     data-cursor-text="View">
-                    <img src="{{ url('frontend/assets/img/gallery/new-images/05.jpg') }}" loading="lazy"
-                        decoding="async" title="Kitchen Design" alt="Kitchen Design">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-images/05.jpg'), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/05.jpg') }}" title="Kitchen Design" alt="Kitchen Design">
                     <div class="gallery-caption">
                         Kitchen Design
                     </div>
@@ -878,7 +870,7 @@
                 <div class="spinner"></div>
                 <p>Loading video...</p>
             </div>
-            <video id="modalVideo" class="w-100 h-100" controls preload="metadata" playsinline>
+            <video id="modalVideo" class="w-100 h-100" controls preload="none" playsinline>
                 <source id="modalVideoSource" src="data:video/mp4;base64," type="video/mp4">
                 Your browser does not support the video tag.
             </video>
@@ -911,7 +903,7 @@
                                 <div class="member-img wa-fix wa-img-cover">
                                     <a href="{{ route('teamDetails', ['member' => $team->id]) }}"
                                         data-cursor-text="Details">
-                                        <img src="{{ url('storage/' . $team->card_img) }}" alt="{{ $team->name }}">
+                                        <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $team->card_img), true, '100vw') !!} src="{{ \App\Support\Seo::asset('storage/' . $team->card_img) }}" alt="{{ $team->name }}">
                                     </a>
                                 </div>
                                 <div class="content">
@@ -1220,7 +1212,7 @@
                 <div class="bs-subtitle-4 ">
                     <span class="text">blog & news</span>
                     <span class="icon">
-                        <img src="{{ url('frontend/assets/img/illus/subtitle-4-icon.svg') }}" title="subtitle third"
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon.svg') }}" title="subtitle third"
                             alt="subtitle third">
                     </span>
                 </div>
@@ -1255,10 +1247,9 @@
                                         <a href="{{ route('blogDeails', $blog->slug) }}" aria-label="name"
                                             data-cursor-text="View">
                                             <span class="anx-blog-hover-badge">{{ $blog->blogarticle }}</span>
-                                            <img src="{{ url('storage/' . str_replace('\\', '/', $blog->home_card_img)) }}"
-                                                loading="lazy" decoding="async" title="{{ $blog->title }}"
+                                            <img {!! \App\Support\Seo::imageAttributes(url('storage/' . str_replace('\\', '/', $blog->home_card_img)), true, '(max-width: 767px) 100vw, 50vw', true) !!} src="{{ \App\Support\Seo::asset('storage/' . str_replace('\\', '/', $blog->home_card_img)) }}" title="{{ $blog->title }}"
                                                 alt="{{ $blog->title }}">
-                                            {{-- <img src="{{ url('storage/' . $blog->home_card_img) }}" title="{{ $blog->title }}" alt="{{ $blog->title }}"> --}}
+                                            {{-- <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $blog->home_card_img), true, '100vw') !!} src="{{ \App\Support\Seo::asset('storage/' . $blog->home_card_img) }}" title="{{ $blog->title }}" alt="{{ $blog->title }}"> --}}
                                         </a>
                                     </div>
                                     <div class="content">
@@ -1303,8 +1294,8 @@
 
         <div class="p-name">The Granny Annexe Company</div>
 
-        <img class="u-logo"
-        src="https://www.grannyannexecompany.co.uk/logo.png"
+        <img {!! \App\Support\Seo::imageAttributes(\App\Support\Seo::image(setting('site.logo')), true, '100vw') !!} class="u-logo"
+        src="{{ \App\Support\Seo::image(setting('site.logo')) }}"
         alt="The Granny Annexe Company">
 
         <p class="p-note">
@@ -1334,10 +1325,7 @@
         </span>
         </div>
 
-        <a class="u-email"
-        href="mailto:[email protected]">
-        [email protected]
-        </a>
+
 
         <a class="p-tel"
         href="tel:+443334440376">
@@ -1363,6 +1351,7 @@
 @section('js')
     <!-- Swiper JS -->
     <script>
+        waWhenNear(document.querySelector('.BlogSwiper'), function () {
         var partnerSwiper = new Swiper('.BlogSwiper', {
             // slidesPerView: 2,
             spaceBetween: 20,
@@ -1395,7 +1384,9 @@
                 }
             }
         });
+        });
 
+        waWhenNear(document.querySelector('.ClientVideoSwiper'), function () {
         var clientVideoSwiper = new Swiper('.ClientVideoSwiper', {
             spaceBetween: 20,
             loop: true,
@@ -1418,6 +1409,7 @@
                     slidesPerView: 3
                 }
             }
+        });
         });
 
         // Lazy load and autoplay videos when they come into view
@@ -1467,21 +1459,7 @@
             let activeVideoRequest = null;
             let videoLoadToken = 0;
 
-            // Preload video metadata only
-            function preloadVideo(videoSrc) {
-                const video = document.createElement('video');
-                video.preload = 'metadata';
-                video.src = videoSrc;
-            }
-
-            // Preload all videos on page load
-            videoCards.forEach(card => {
-                const videoSrc = card.getAttribute('data-video-src');
-                if (card.getAttribute('data-video-type') !== 'youtube') {
-                    preloadVideo(videoSrc);
-                }
-            });
-
+            // Fetch video only when the visitor opens its player.
             async function getSeekableVideoUrl(videoSrc, signal) {
                 if (seekableVideoUrls.has(videoSrc)) {
                     return seekableVideoUrls.get(videoSrc);

@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp'))
     <meta name="title" content="Garden Granny Annexe UK Gallery | ANX Builds Projects">
     <meta name="description" content="Garden granny annexe UK gallery by ANX Builds showcasing real completed projects. View designs, layouts and finishes. Get inspired and request your free quote today.">
     <meta property="og:title" content="Garden Granny Annexe UK Gallery | ANX Builds Projects">
@@ -130,7 +131,7 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
     <!-- breadcrumb-start -->
     <section class="breadcrumb-area gallery-main wa-p-relative" >
         <div class="breadcrumb-bg-img gallery wa-fix wa-img-cover">
-            <img loading="lazy" decoding="async" class="wa-parallax-img" title="breadcrumb-gallery" src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp') }}" alt="breadcrumb-gallery">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp'), false, '100vw', true) !!} class="wa-parallax-img" title="breadcrumb-gallery" src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp') }}" alt="breadcrumb-gallery">
         </div>
 
         <div class="container bs-container-1">
@@ -172,7 +173,7 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
                         <div class="bs-project-4-card-single has-card-1">
                             <div class="card-img wa-fix wa-img-cover">
                                 <a href="#" aria-label="name" data-cursor-text="View">
-                                    <img loading="lazy" decoding="async" title="first gallery" src="{{ url('frontend/assets/img/gallery/01.webp') }}" alt="first gallery">
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/01.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="first gallery" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/01.webp') }}" alt="first gallery">
                                 </a>
                             </div>
                             <div class="content">
@@ -186,7 +187,7 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
                         <div class="bs-project-4-card-single has-card-2">
                             <div class="card-img wa-fix wa-img-cover">
                                 <a href="#" aria-label="name" data-cursor-text="View">
-                                    <img loading="lazy" decoding="async" title="second gallery"  src="{{ url('frontend/assets/img/gallery/02.webp') }}" alt="second gallery">
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/02.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="second gallery"  src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/02.webp') }}" alt="second gallery">
                                 </a>
                             </div>
                             <div class="content">
@@ -200,7 +201,7 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
                         <div class="bs-project-4-card-single has-card-3">
                             <div class="card-img wa-fix wa-img-cover">
                                 <a href="#" aria-label="name" data-cursor-text="View">
-                                    <img loading="lazy" decoding="async" title="third gallery" src="{{ url('frontend/assets/img/gallery/03.webp') }}" alt="third gallery">
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/03.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="third gallery" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/03.webp') }}" alt="third gallery">
                                 </a>
                             </div>
                             <div class="content">
@@ -214,7 +215,7 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
                         <div class="bs-project-4-card-single has-card-4">
                             <div class="card-img wa-fix wa-img-cover">
                                 <a href="#" aria-label="name" data-cursor-text="View">
-                                    <img loading="lazy" decoding="async" title="fourth gallery" src="{{ url('frontend/assets/img/gallery/04.webp') }}" alt="fourth gallery">
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/04.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="fourth gallery" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/04.webp') }}" alt="fourth gallery">
                                 </a>
                             </div>
                             <div class="content">
@@ -242,317 +243,317 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
 
         <div class="masonry-container">
             <div class="gallery-box">
-                <img fetchpriority="high" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/01.webp') }}" alt="Bespoke granny annexe exterior with modern garden setting in the UK">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/01.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} fetchpriority="high" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/01.webp') }}" alt="Bespoke granny annexe exterior with modern garden setting in the UK">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/03.webp') }}" alt="Luxury garden annexe with contemporary cladding and large glazed entrance">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/03.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/03.webp') }}" alt="Luxury garden annexe with contemporary cladding and large glazed entrance">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/02.webp') }}" alt="Custom built granny annexe with landscaped outdoor space and patio doors">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/02.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/02.webp') }}" alt="Custom built granny annexe with landscaped outdoor space and patio doors">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/15.webp') }}" alt="Modern steel frame granny annexe designed for comfortable independent living">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/15.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/15.webp') }}" alt="Modern steel frame granny annexe designed for comfortable independent living">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/04.webp') }}" alt="Detached garden annexe with premium exterior finish and private access">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/04.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/04.webp') }}" alt="Detached garden annexe with premium exterior finish and private access">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/14.webp') }}" alt="Contemporary granny annexe home with bright windows and compact layout">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/14.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/14.webp') }}" alt="Contemporary granny annexe home with bright windows and compact layout">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/06.webp') }}" alt="Turnkey garden annexe installation with stylish exterior and garden views">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/06.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/06.webp') }}" alt="Turnkey garden annexe installation with stylish exterior and garden views">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/07.webp') }}" alt="Bespoke modular granny annexe with durable cladding and house style finish">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/07.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/07.webp') }}" alt="Bespoke modular granny annexe with durable cladding and house style finish">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/09.webp') }}" alt="Luxury granny annexe garden home with modern architecture and outdoor space">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/09.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/09.webp') }}" alt="Luxury granny annexe garden home with modern architecture and outdoor space">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/10.webp') }}" alt="Fully fitted garden annexe exterior showing high quality UK build design">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/10.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Exterior Design" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/10.webp') }}" alt="Fully fitted garden annexe exterior showing high quality UK build design">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Bedroom Space" title="Bedroom Space" src="{{ url('frontend/assets/img/gallery/12.webp') }}" alt="Modern granny annexe with private entrance and low maintenance garden setting">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/12.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Bedroom Space" title="Bedroom Space" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/12.webp') }}" alt="Modern granny annexe with private entrance and low maintenance garden setting">
                 <div class="gallery-caption">Bedroom Space</div>
             </div>
 
             <div class="gallery-box">
-                <img width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Living Area" title="Exterior Design" src="{{ url('frontend/assets/img/gallery/13.webp') }}" alt="Premium garden annexe with clean exterior lines and residential finish">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/13.webp'), true, '(max-width: 767px) 100vw, 50vw', false) !!} width="390" height="260" data-fancybox="gallery" data-caption="Living Area" title="Exterior Design" src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/13.webp') }}" alt="Premium garden annexe with clean exterior lines and residential finish">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Structure" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/16.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/16.jpg') }}" alt="Completed granny annexe project with modern garden building design UK">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/16.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Structure" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}" alt="Completed granny annexe project with modern garden building design UK">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Garden Annexe" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/01.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/01.jpg') }}" alt="Open plan granny annexe interior with living area and natural light">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/01.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Garden Annexe" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/01.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/01.jpg') }}" alt="Open plan granny annexe interior with living area and natural light">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Kitchen Installation" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/02.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/02.jpg') }}" alt="Modern garden annexe kitchen with fitted cabinets and compact layout">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/02.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Kitchen Installation" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/02.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/02.jpg') }}" alt="Modern garden annexe kitchen with fitted cabinets and compact layout">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Interior Details" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/03.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/03.jpg') }}" alt="Luxury granny annexe living room with contemporary furniture and bright finish">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/03.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Interior Details" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/03.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/03.jpg') }}" alt="Luxury granny annexe living room with contemporary furniture and bright finish">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setup" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/04.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/04.jpg') }}" alt="Bespoke annexe bedroom design with comfortable layout for independent living">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/04.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setup" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/04.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/04.jpg') }}" alt="Bespoke annexe bedroom design with comfortable layout for independent living">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Living Space" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/05.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/05.jpg') }}" alt="Garden annexe bathroom with modern fixtures and space saving design">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/05.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Living Space" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/05.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/05.jpg') }}" alt="Garden annexe bathroom with modern fixtures and space saving design">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Modern Washroom" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/06.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/06.jpg') }}" alt="Compact granny annexe kitchen and dining space for everyday living">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/06.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Modern Washroom" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/06.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/06.jpg') }}" alt="Compact granny annexe kitchen and dining space for everyday living">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Bedroom View" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/07.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/07.jpg') }}" alt="Premium granny annexe interior with open plan lounge and kitchen area">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/07.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Bedroom View" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/07.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/07.jpg') }}" alt="Premium granny annexe interior with open plan lounge and kitchen area">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Kitchen Space" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/08.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/08.jpg') }}" alt="Modern annexe bedroom with soft lighting and practical storage space">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/08.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Kitchen Space" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/08.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/08.jpg') }}" alt="Modern annexe bedroom with soft lighting and practical storage space">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Washroom Setup" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/09.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/09.jpg') }}" alt="Contemporary garden annexe living space with sofa and stylish decor">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/09.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Washroom Setup" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/09.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/09.jpg') }}" alt="Contemporary garden annexe living space with sofa and stylish decor">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Interior Flow" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/10.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/10.jpg') }}" alt="Fully furnished granny annexe interior designed as a complete small home">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/10.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Interior Flow" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/10.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/10.jpg') }}" alt="Fully furnished granny annexe interior designed as a complete small home">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/11.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/11.jpg') }}" alt="Bespoke garden annexe kitchen with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/11.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/11.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/11.jpg') }}" alt="Bespoke garden annexe kitchen with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-01.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-01.jpg') }}" alt="Bespoke garden annexe kitchen with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-01.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-01.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-01.jpg') }}" alt="Bespoke garden annexe kitchen with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-02.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-02.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-02.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-02.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-02.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-03.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-03.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-03.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-03.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-03.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-04.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-04.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-04.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-04.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-04.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-05.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-05.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-05.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-05.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-05.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-06.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-06.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-06.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-06.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-06.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-07.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-07.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-07.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-07.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-07.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-08.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-08.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-08.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-08.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-08.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-09.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-09.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-09.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-09.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-09.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-10.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-10.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-10.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-10.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-10.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-11.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-11.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-11.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-11.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-11.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-12.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-12.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-12.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-12.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-12.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-13.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-13.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-13.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-13.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-13.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-14.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-14.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-14.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-14.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-14.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-15.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-15.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-15.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-15.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-15.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-16.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-16.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-16.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-16.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-16.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-17.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-17.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-17.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-17.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-17.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-18.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-18.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-18.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-18.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-18.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-19.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-19.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-19.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-19.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-19.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-20.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-20.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-20.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-20.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-20.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-21.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-21.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-21.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-21.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-21.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-22.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-22.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-22.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-22.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-22.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-23.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-23.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-23.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-23.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-23.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-24.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-24.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-24.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-24.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-24.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-25.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-25.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-25.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-25.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-25.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-26.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-26.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-26.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-26.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-26.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-27.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-27.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-27.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-27.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-27.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-28.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-28.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-28.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-28.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-28.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-29.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-29.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-29.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-29.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-29.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-30.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-30.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-30.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-30.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-30.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-31.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-31.jpg') }}" alt="Bespoke garden annexe kitchen with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-31.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-31.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-31.jpg') }}" alt="Bespoke garden annexe kitchen with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-32.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-32.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-32.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-32.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-32.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-33.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-33.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-33.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-33.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-33.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-34.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-34.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-34.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-34.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-34.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-35.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-35.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-35.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-35.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-35.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-36.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-36.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-36.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-36.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-36.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-37.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-37.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-37.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-37.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-37.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-38.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-38.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-38.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-38.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-38.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-39.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-39.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-39.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-39.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/outdoor/outdoor-39.jpg') }}" alt="Bespoke garden annexe Exterior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Exterior Design</div>
             </div>
 
@@ -560,369 +561,369 @@ Garden Granny Annexe UK Gallery | ANX Builds Projects
 
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-01.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-01.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-01.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-01.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-01.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-02.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-02.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-02.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-02.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-02.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-04.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-04.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-04.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-04.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-04.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-05.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-05.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-05.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-05.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-05.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-06.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-06.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-06.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-06.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-06.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-07.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-07.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-07.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-07.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-07.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-08.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-08.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-08.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-08.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-08.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-09.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-09.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-09.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-09.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-09.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-10.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-10.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-10.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-10.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-10.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-11.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-11.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-11.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-11.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-11.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-12.jpeg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-12.jpeg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-12.jpeg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-12.jpeg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-12.jpeg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-13.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-13.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-13.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-13.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-13.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-14.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-14.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-14.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-14.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-14.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-15.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-15.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-15.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-15.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-15.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-16.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-16.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-16.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-16.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-16.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-17.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-17.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-17.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-17.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-17.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-18.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-18.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-18.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-18.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-18.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-19.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-19.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-19.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-19.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-19.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-20.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-20.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-20.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-20.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-20.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-21.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-21.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-21.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-21.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-21.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-22.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-22.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-22.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-22.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-22.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-23.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-23.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-23.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-23.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-23.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-24.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-24.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-24.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-24.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-24.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-25.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-25.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-25.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-25.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-25.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-26.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-26.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-26.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-26.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-26.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-27.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/inner/inner-27.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/inner/inner-27.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-27.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/inner/inner-27.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Interior Design" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/12.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/12.jpg') }}" alt="Luxury annexe bathroom with walk in shower and premium tiled finish">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/12.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Interior Design" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/12.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/12.jpg') }}" alt="Luxury annexe bathroom with walk in shower and premium tiled finish">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Detail" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/13.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/13.jpg') }}" alt="Open plan garden annexe home interior with kitchen lounge and dining area">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/13.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Detail" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/13.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/13.jpg') }}" alt="Open plan garden annexe home interior with kitchen lounge and dining area">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Interior Design" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/14.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/14.jpg') }}" alt="Modern granny annexe interior with neutral colours and high quality finish">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/14.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Interior Design" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/14.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/14.jpg') }}" alt="Modern granny annexe interior with neutral colours and high quality finish">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Bedroom Interior" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/15.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/15.jpg') }}" alt="Compact annexe living room designed for comfort privacy and independence">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/15.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Bedroom Interior" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/15.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/15.jpg') }}" alt="Compact annexe living room designed for comfort privacy and independence">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Outdoor View" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/16.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/16.jpg') }}" alt="Turnkey granny annexe interior showing fitted kitchen and practical layout">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/16.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Outdoor View" title="Interior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/16.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/16.jpg') }}" alt="Turnkey granny annexe interior showing fitted kitchen and practical layout">
                 <div class="gallery-caption">Interior Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Kitchen Area" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/23.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/23.jpg') }}" alt="Garden annexe bedroom with natural daylight and modern home styling">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/23.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Kitchen Area" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/23.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/23.jpg') }}" alt="Garden annexe bedroom with natural daylight and modern home styling">
                 <div class="gallery-caption">Kitchen Area</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Washroom Style" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/29.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/29.jpg') }}" alt="Steel frame garden annexe build showing strong modular construction system">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/29.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Washroom Style" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/29.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/29.jpg') }}" alt="Steel frame garden annexe build showing strong modular construction system">
                 <div class="gallery-caption">Kitchen Area</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Interior Aesthetics" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/25.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/25.jpg') }}" alt="Granny annexe construction with durable steel frame and insulated structure">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/25.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Interior Aesthetics" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/25.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/25.jpg') }}" alt="Granny annexe construction with durable steel frame and insulated structure">
                 <div class="gallery-caption">Kitchen Area</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Modern Kitchen" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/26.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/26.jpg') }}" alt="Modular garden annexe installation showing efficient UK build process">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/26.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Modern Kitchen" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/26.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/26.jpg') }}" alt="Modular garden annexe installation showing efficient UK build process">
                 <div class="gallery-caption">Kitchen Area</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Washroom Design" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/27.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/27.jpg') }}" alt="High quality annexe frame system designed for long lasting garden homes">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/27.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Washroom Design" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/27.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/27.jpg') }}" alt="High quality annexe frame system designed for long lasting garden homes">
                 <div class="gallery-caption">Kitchen Area</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-images/05.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-images/05.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-01.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-01.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-02.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-02.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-03.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-03.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-04.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-04.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-05.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-05.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-06.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-06.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-07.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-07.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-08.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-08.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-09.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-09.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-10.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-10.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-11.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-11.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-12.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-12.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-13.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-13.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-14.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-14.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
-                <div class="gallery-caption">Kitchen Area</div>
-            </div>
-
-            <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-15.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-15.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-images/05.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/05.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/05.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
                 <div class="gallery-caption">Kitchen Area</div>
             </div>
 
 
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Living Space" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-images/01.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-images/01.jpg') }}" alt="Bespoke granny annexe design with engineered structure and premium materials">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-01.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-01.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-01.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-02.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-02.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-02.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-03.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-03.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-03.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-04.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-04.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-04.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-05.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-05.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-05.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-06.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-06.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-06.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-07.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-07.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-07.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-08.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-08.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-08.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-09.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-09.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-09.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-10.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-10.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-10.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-11.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-11.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-11.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-12.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-12.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-12.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-13.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-13.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-13.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-14.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-14.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-14.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-15.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Setting" title="Kitchen Area" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-15.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/kitchen/kitchen-15.jpg') }}" alt="Garden annexe build in progress with precision steel frame construction">
+                <div class="gallery-caption">Kitchen Area</div>
+            </div>
+
+
+
+            <div class="gallery-box">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-images/01.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Living Space" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/01.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/01.jpg') }}" alt="Bespoke granny annexe design with engineered structure and premium materials">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Approach" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-images/02.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-images/02.jpg') }}" alt="Completed modular garden annexe with house level specification and insulation">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-images/02.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Approach" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/02.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/02.jpg') }}" alt="Completed modular garden annexe with house level specification and insulation">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Outdoor Patio" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-images/03.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-images/03.jpg') }}" alt="Custom garden annexe project showing exterior finish and structural quality">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-images/03.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Outdoor Patio" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/03.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/03.jpg') }}" alt="Custom garden annexe project showing exterior finish and structural quality">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Garden Annexe" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-images/06.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-images/06.jpg') }}" alt="Garden annexe installation with modern building method and durable framework">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-images/06.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Garden Annexe" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/06.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-images/06.jpg') }}" alt="Garden annexe installation with modern building method and durable framework">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Interior Finishing" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/18.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/18.jpg') }}" alt="Premium granny annexe construction detail for energy efficient independent living">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/18.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Interior Finishing" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/18.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/18.jpg') }}" alt="Premium granny annexe construction detail for energy efficient independent living">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Deck" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/19.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/19.jpg') }}" alt="Two bedroom granny annexe layout designed for family accommodation in the UK">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/19.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Deck" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/19.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/19.jpg') }}" alt="Two bedroom granny annexe layout designed for family accommodation in the UK">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Spacious Layout" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/20.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/20.jpg') }}" alt="Garden annexe home with practical layout for elderly relatives and guests">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/20.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Spacious Layout" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/20.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/20.jpg') }}" alt="Garden annexe home with practical layout for elderly relatives and guests">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Kitchen Setup" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/21.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/21.jpg') }}" alt="Bespoke UK granny annexe with modern finish and accessible living space">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/21.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Kitchen Setup" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/21.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/21.jpg') }}" alt="Bespoke UK granny annexe with modern finish and accessible living space">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Exterior Entrance" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/new-second-images/22.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/new-second-images/22.jpg') }}" alt="Luxury garden annexe project designed for flexible independent accommodation">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/new-second-images/22.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Exterior Entrance" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/22.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/new-second-images/22.jpg') }}" alt="Luxury garden annexe project designed for flexible independent accommodation">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
 
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-01.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-01.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-01.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Exterior Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-01.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-01.jpg') }}" alt="Bespoke garden annexe Interior Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-02.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-02.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-02.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-02.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-02.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-04.jpeg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-04.jpeg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-04.jpeg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-04.jpeg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-04.jpeg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-05.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-05.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-05.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-05.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-05.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-06.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-06.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-06.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-06.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-06.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-07.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-07.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-07.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-07.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-07.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-08.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-08.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-08.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-08.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-08.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-09.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-09.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-09.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-09.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-09.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-10.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-10.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-10.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-10.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-10.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-11.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-11.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-11.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-11.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-11.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 
             <div class="gallery-box">
-                <img class="gallery-lazy-image" width="390" height="260" loading="lazy" decoding="async" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-12.jpg') }}" data-gallery-src="{{ url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-12.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/gallery-v2/washroom/washroom-12.jpg'), true, '(max-width: 767px) 100vw, 50vw', false) !!} class="gallery-lazy-image" width="390" height="260" data-fancybox="gallery" data-caption="Open Kitchen" title="Washroom Design" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-12.jpg') }}" data-gallery-src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/gallery-v2/washroom/washroom-12.jpg') }}" alt="Bespoke garden annexe Washroom Design with modern appliances and clean worktops">
                 <div class="gallery-caption">Washroom Design</div>
             </div>
 

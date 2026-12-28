@@ -1,14 +1,15 @@
 @extends('frontend.layouts.master')
 
-@section('title', $story['title'] . ' | The Granny Annexe Company')
+@section('title', $story['title'])
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset($story['image']))
     <meta name="description" content="{{ $story['meta_description'] }}">
 @endsection
 
 @section('content')
     <section class="anx-story-detail-hero">
-        <img src="{{ url($story['image']) }}" alt="{{ $story['card_title'] }}" class="anx-story-detail-hero__image">
+        <img {!! \App\Support\Seo::imageAttributes(url($story['image']), false, '100vw') !!} src="{{ \App\Support\Seo::asset($story['image']) }}" alt="{{ $story['card_title'] }}" class="anx-story-detail-hero__image">
         <div class="anx-story-detail-hero__overlay"></div>
         <div class="container bs-container-1 anx-story-detail-hero__content">
             <span class="anx-eyebrow anx-eyebrow--light">Real client experience · {{ $story['location'] }}</span>
@@ -26,7 +27,7 @@
                 <div class="anx-story-detail-main__copy">
                     <h5 class="bs-subtitle-4">
                         <span class="text">Completed garden annexe</span>
-                        <span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span>
+                        <span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span>
                     </h5>
                     <h2 class="bs-sec-title-4">{{ $story['card_title'] }}</h2>
                     @foreach ($story['paragraphs'] as $paragraph)
@@ -49,7 +50,7 @@
     @if (!empty($story['features']))
         <section class="anx-story-specs">
             <div class="container bs-container-2">
-                <h5 class="bs-subtitle-4"><span class="text">Project details</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+                <h5 class="bs-subtitle-4"><span class="text">Project details</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
                 <div class="anx-story-specs__heading">
                     <h2 class="bs-sec-title-4">A closer look at the finished annexe</h2>
                     <p class="bs-p-4">The dimensions, layout choices and finishes featured in this completed garden annexe project.</p>
@@ -71,7 +72,7 @@
                 <p>{{ $story['video_text'] }}</p>
             </div>
             <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="{{ $story['video'] }}" aria-label="Play {{ $story['card_title'] }} video">
-                <img src="{{ url($story['image']) }}" alt="{{ $story['card_title'] }} video">
+                <img {!! \App\Support\Seo::imageAttributes(url($story['image']), true, '100vw') !!} src="{{ \App\Support\Seo::asset($story['image']) }}" alt="{{ $story['card_title'] }} video">
                 <span><i class="fa-solid fa-play"></i></span>
             </button>
         </div>

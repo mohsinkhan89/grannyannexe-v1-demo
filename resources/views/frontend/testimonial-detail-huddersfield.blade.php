@@ -1,18 +1,19 @@
 @extends('frontend.layouts.master')
 
-@section('title', '6m x 6.6m Contemporary Luxury Granny Annexe - Client Handover | The Granny Annexe Company')
+@section('title', '6m x 6.6m Contemporary Luxury Granny Annexe')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/testimonials/huddersfield-charcoal-annexe.png'))
     <meta name="description" content="Explore this 39.6m² contemporary one-bedroom granny annexe with charcoal composite cladding, a fitted kitchen and modern shower room.">
 @endsection
 
 @section('content')
     <section class="anx-story-detail-hero">
-        <img src="{{ url('frontend/assets/testimonials/huddersfield-charcoal-annexe.png') }}" alt="6m x 6.6m contemporary charcoal-clad granny annexe in Huddersfield" class="anx-story-detail-hero__image">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/huddersfield-charcoal-annexe.png'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/huddersfield-charcoal-annexe.png') }}" alt="6m x 6.6m contemporary charcoal-clad granny annexe in Huddersfield" class="anx-story-detail-hero__image">
         <div class="anx-story-detail-hero__overlay"></div>
         <div class="container bs-container-1 anx-story-detail-hero__content">
             <span class="anx-eyebrow anx-eyebrow--light">Real client experience</span>
-            <h1>6m x 6.6m Contemporary Luxury Granny Annexe - Client Handover</h1>
+            <h1>6m x 6.6m Contemporary Luxury Granny Annexe</h1>
             <p>Explore this beautifully finished 39.6m² steel frame granny annexe, featuring contemporary composite cladding, anthracite triple-glazed French doors, a fitted kitchen, modern shower room and stylish interior finishes.</p>
             <button type="button" class="anx-story-detail__play js-anx-story" data-video="https://www.youtube.com/embed/xDsx6rpPP8I?autoplay=1&amp;rel=0"><span><i class="fa-solid fa-play"></i></span> Watch the client story</button>
         </div>
@@ -22,7 +23,7 @@
         <div class="container bs-container-2">
             <div class="anx-story-detail-main__grid">
                 <div class="anx-story-detail-main__copy">
-                    <h5 class="bs-subtitle-4"><span class="text">Contemporary compact living</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+                    <h5 class="bs-subtitle-4"><span class="text">Contemporary compact living</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
                     <h2 class="bs-sec-title-4">Modern style, comfort and everyday practicality</h2>
                     <p>This beautifully designed 6m x 6.6m steel frame granny annexe demonstrates how a thoughtfully planned garden building can provide comfortable, modern accommodation within a relatively compact footprint.</p>
                     <p>Offering approximately 39.6m² of external floor area, it combines contemporary architectural styling with practical interior features for homeowners looking to create additional living accommodation within their garden.</p>
@@ -43,7 +44,7 @@
 
     <section class="anx-story-specs">
         <div class="container bs-container-2">
-            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
             <div class="anx-story-specs__heading"><h2 class="bs-sec-title-4">Key features of this luxury garden annexe</h2><p class="bs-p-4">A complete one-bedroom home with durable finishes and the essential comforts needed for everyday living.</p></div>
             <div class="anx-story-specs__grid">
                 <article><span>01</span><div><h3>Dimensions</h3><p>6m x 6.6m, providing approximately 39.6m² of external footprint.</p></div></article>
@@ -95,7 +96,7 @@
     <section class="anx-story-detail-video">
         <div class="container bs-container-2">
             <div class="anx-story-detail-video__heading"><span class="anx-eyebrow">Client handover</span><h2>Discover the finished contemporary annexe</h2><p>Join Matt as he hands over this stunning garden annexe and explores how thoughtful design and quality finishes create a comfortable, practical living space within a compact footprint.</p></div>
-            <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/xDsx6rpPP8I?autoplay=1&amp;rel=0" aria-label="Play the Huddersfield client handover"><img src="{{ url('frontend/assets/testimonials/huddersfield-charcoal-annexe.png') }}" alt="Huddersfield contemporary luxury granny annexe client handover"><span><i class="fa-solid fa-play"></i></span></button>
+            <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/xDsx6rpPP8I?autoplay=1&amp;rel=0" aria-label="Play the Huddersfield client handover"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/huddersfield-charcoal-annexe.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/huddersfield-charcoal-annexe.png') }}" alt="Huddersfield contemporary luxury granny annexe client handover"><span><i class="fa-solid fa-play"></i></span></button>
         </div>
     </section>
 

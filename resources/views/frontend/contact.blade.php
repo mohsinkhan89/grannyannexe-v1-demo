@@ -20,10 +20,9 @@
         03334440376
         </a>
 
-        <a class="u-email"
-        href="mailto:[email protected]">
-        [email protected]
-        </a>
+        @if(filter_var(setting('site.web-email'), FILTER_VALIDATE_EMAIL))
+            <a class="u-email" href="mailto:{{ setting('site.web-email') }}">{{ setting('site.web-email') }}</a>
+        @endif
     </div>
 @endsection
 
@@ -38,7 +37,7 @@ Garden Granny Annexe UK Contact | ANX Builds Today
 <!-- breadcrumb-start -->
 <section class="breadcrumb-area wa-p-relative">
     <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-        <img class="wa-parallax-img" title="breadcrumb-contact" loading="lazy" decoding="async" src="{{url('frontend/assets/img/breadcrumb/breadcrumb-contact.webp')}}" alt="breadcrumb-contact">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-contact.webp'), false, '100vw', true) !!} class="wa-parallax-img" title="breadcrumb-contact" src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-contact.webp') }}" alt="breadcrumb-contact">
     </div>
 
     <div class="container bs-container-1">
@@ -149,7 +148,7 @@ Garden Granny Annexe UK Contact | ANX Builds Today
         <div class="bs-contact-6-wrap">
 
             <div class="bs-contact-6-img wa-fix wa-img-cover">
-                <img title="contact-img" loading="lazy" decoding="async" src="{{url('frontend/assets/img/contact/contact-img.webp')}}" alt="A thoughtfully designed garden annexe by ANX Builds">                <div class="anx-contact-image-copy">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/contact/contact-img.webp'), true, '(max-width: 767px) 100vw, 50vw', true) !!} title="contact-img" src="{{ \App\Support\Seo::asset('frontend/assets/img/contact/contact-img.webp') }}" alt="A thoughtfully designed garden annexe by ANX Builds">                <div class="anx-contact-image-copy">
                     <span class="anx-contact-eyebrow">YOUR SPACE. YOUR POSSIBILITIES.</span>
                     <h3>A little more space.<br>A whole new chapter.</h3>
                     <p>From the first idea to the finishing touches, let us help you create a space that feels like home.</p>

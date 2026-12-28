@@ -1,6 +1,7 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-blogs.webp'))
     <meta name="title" content="Garden Granny Annexe UK Blog | ANX Builds Insights">
     <meta name="description" content="Garden granny annexe UK blog from ANX Builds covering costs, planning permission and design tips. Stay informed and speak to our experts for free advice today.">
     <meta property="og:title" content="Garden Granny Annexe UK Blog | ANX Builds Insights">
@@ -10,25 +11,10 @@
 @endsection
 
 @section('schema')
-    <script type="application/ld+json">
-        {
-        "@context":"https://schema.org",
-
-        "@type":"Article",
-
-        "headline":"BLOG TITLE",
-
-            "author":{
-            "@type":"Organization",
-            "name":"The Granny Annexe Company"
-            },
-
-            "publisher":{
-            "@type":"Organization",
-            "name":"The Granny Annexe Company"
-            }
-        }
-        </script>
+<script type="application/ld+json">{!! \App\Support\Seo::json([
+    '@context' => 'https://schema.org', '@type' => 'Blog', 'url' => route('blogs'),
+    'name' => 'Garden Granny Annexe UK Blog', 'publisher' => ['@id' => \App\Support\Seo::ORGANIZATION]
+]) !!}</script>
 @endsection
 
 @section('title')
@@ -43,7 +29,7 @@ Garden Granny Annexe UK Blog | ANX Builds Insights
     <!-- breadcrumb-start -->
     <section class="breadcrumb-area wa-p-relative" >
         <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-            <img class="wa-parallax-img" title="breadcrumb-blogs" src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-blogs.webp') }}" alt="breadcrumb-blogs">
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-blogs.webp'), false, '100vw') !!} class="wa-parallax-img" title="breadcrumb-blogs" src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-blogs.webp') }}" alt="breadcrumb-blogs">
         </div>
 
         <div class="container bs-container-1">
@@ -82,8 +68,8 @@ Garden Granny Annexe UK Blog | ANX Builds Insights
                 <div class="bs-blog-1-item wa-3dUp">
                     <div class="item-img wa-fix wa-img-cover">
                         <a href="{{ route('blogDeails', $blog->slug) }}" aria-label="name" data-cursor-text="View">
-                            <img src="{{ url('storage/' . str_replace('\\', '/', $blog->home_card_img)) }}" title="{{ $blog->title }}" alt="{{ $blog->title }}">
-                            {{-- <img src="{{ url('storage/' . $blog->home_card_img) }}" title="{{ $blog->title }}" alt="{{ $blog->title }}"> --}}
+                            <img {!! \App\Support\Seo::imageAttributes(url('storage/' . str_replace('\\', '/', $blog->home_card_img)), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('storage/' . str_replace('\\', '/', $blog->home_card_img)) }}" title="{{ $blog->title }}" alt="{{ $blog->title }}">
+                            {{-- <img {!! \App\Support\Seo::imageAttributes(url('storage/' . $blog->home_card_img), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('storage/' . $blog->home_card_img) }}" title="{{ $blog->title }}" alt="{{ $blog->title }}"> --}}
                         </a>
                     </div>
                     <p class="item-date bs-p-1">

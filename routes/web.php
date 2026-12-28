@@ -113,7 +113,8 @@ Route::get('/sitemap.xml', function () {
 
             return in_array('GET', $route->methods(), true)
                 && strpos($action, FrontendController::class . '@') === 0
-                && strpos($route->uri(), '{') === false;
+                && strpos($route->uri(), '{') === false
+                && $route->getName() !== 'contactToken';
         })
         ->map(function ($route) {
             return [
@@ -147,7 +148,10 @@ Route::get('/sitemap.xml', function () {
         ];
     });
 
-    $urls = $pages->concat($blogs)->concat($services)->concat($contentPages)->unique('loc')->values();
+    $testimonials = collect(config('seo.testimonials'))->map(function ($slug) {
+        return ['loc' => route('testimonialDetail', $slug), 'lastmod' => null, 'priority' => '0.7'];
+    });
+    $urls = $pages->concat($blogs)->concat($services)->concat($contentPages)->concat($testimonials)->unique('loc')->values();
     $xml = '<?xml version="1.0" encoding="UTF-8"?>' . PHP_EOL;
     $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . PHP_EOL;
 
@@ -187,7 +191,8 @@ Route::get('/llms.txt', function () {
 
             return in_array('GET', $route->methods(), true)
                 && strpos($action, FrontendController::class . '@') === 0
-                && strpos($route->uri(), '{') === false;
+                && strpos($route->uri(), '{') === false
+                && $route->getName() !== 'contactToken';
         })
         ->map(function ($route) use ($link) {
             $uri = $route->uri();

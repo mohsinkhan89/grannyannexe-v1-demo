@@ -228,7 +228,7 @@ class FrontendController extends Controller
     public function servicedetail($slug)
     {
         $view = 'frontend.servicedetail';
-        $serviceDetails = Service::where('slug', $slug)->first();
+        $serviceDetails = Service::where('status', 1)->where('slug', $slug)->firstOrFail();
         $blogs = $this->getBlogs();
         $services = $this->getServices();
         $contentpages = $this->getContentPages();
@@ -569,7 +569,9 @@ class FrontendController extends Controller
             // The enquiry is saved even if notification delivery fails.
             report($exception);
         }
-        $redirect = route('thankyouPage', Str::random(32));
+        $reference = Str::random(32);
+        $request->session()->put('contact_confirmation', $reference);
+        $redirect = route('thankyouPage', $reference);
         if ($request->expectsJson()) {
             return response()->json(['status' => 'success', 'message' => "Thank you, we'll be in touch soon.", 'redirect' => $redirect]);
         }
@@ -606,12 +608,14 @@ class FrontendController extends Controller
         return $this->contactSubmit($request);
     }
 
-    public function thankyouPage()
+    public function thankyouPage(Request $request, $refkey)
     {
+        abort_unless(is_string($request->session()->get('contact_confirmation')) && hash_equals($request->session()->get('contact_confirmation'), $refkey), 404);
         $blogs = $this->getBlogs();
         $services = $this->getServices();
         $contentpages = $this->getContentPages();
-        return view('frontend.contact-thankyou', compact('blogs', 'services','contentpages'));
+        return response()->view('frontend.contact-thankyou', compact('blogs', 'services','contentpages'))
+            ->header('Cache-Control', 'no-store, private');
     }
 }
 

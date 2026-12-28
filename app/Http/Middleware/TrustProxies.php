@@ -7,6 +7,12 @@ use Illuminate\Http\Request;
 
 class TrustProxies extends Middleware
 {
+    public function handle($request, \Closure $next)
+    {
+        $this->proxies = config('seo.trusted_proxies') ?: null;
+        return parent::handle($request, $next);
+    }
+
     /**
      * The trusted proxies for this application.
      *

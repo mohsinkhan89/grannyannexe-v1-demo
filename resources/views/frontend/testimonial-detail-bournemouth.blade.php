@@ -1,18 +1,19 @@
 @extends('frontend.layouts.master')
 
-@section('title', '9.2m x 3.5m Contemporary Granny Annexe | The Granny Annexe Company')
+@section('title', '9.2m x 3.5m Contemporary Granny Annexe')
 
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/testimonials/bournemouth-aerial.jpg'))
     <meta name="description" content="Explore this beautifully designed 32.2m² bespoke granny annexe with contemporary composite cladding, a fitted kitchen and modern shower room.">
 @endsection
 
 @section('content')
     <section class="anx-story-detail-hero">
-        <img src="{{ url('frontend/assets/testimonials/bournemouth-aerial.jpg') }}" alt="Aerial view of the 9.2m x 3.5m contemporary granny annexe" class="anx-story-detail-hero__image">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/bournemouth-aerial.jpg'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/bournemouth-aerial.jpg') }}" alt="Aerial view of the 9.2m x 3.5m contemporary granny annexe" class="anx-story-detail-hero__image">
         <div class="anx-story-detail-hero__overlay"></div>
         <div class="container bs-container-1 anx-story-detail-hero__content">
             <span class="anx-eyebrow anx-eyebrow--light">Real client experience</span>
-            <h1>9.2m x 3.5m Contemporary Granny Annexe - Client Handover</h1>
+            <h1>9.2m x 3.5m Contemporary Granny Annexe</h1>
             <p>Explore this beautifully designed 32m² bespoke granny annexe, combining stylish composite cladding, an EPDM flat roof with skylight, anthracite windows, aluminium French doors, a fitted kitchen and modern shower room.</p>
             <button type="button" class="anx-story-detail__play js-anx-story" data-video="https://www.youtube.com/embed/16wnYRjph90?autoplay=1&amp;rel=0"><span><i class="fa-solid fa-play"></i></span> Watch the client story</button>
         </div>
@@ -22,7 +23,7 @@
         <div class="container bs-container-2">
             <div class="anx-story-detail-main__grid">
                 <div class="anx-story-detail-main__copy">
-                    <h5 class="bs-subtitle-4"><span class="text">Stylish compact garden living</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+                    <h5 class="bs-subtitle-4"><span class="text">Stylish compact garden living</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
                     <h2 class="bs-sec-title-4">A beautifully designed garden annexe combining comfort, style and practicality</h2>
                     <p>This stunning 9.2m x 3.5m steel frame granny annexe demonstrates how a thoughtfully designed garden annexe can provide comfortable, practical accommodation without requiring an exceptionally large garden.</p>
                     <p>With an external footprint of approximately 32m², this bespoke garden annexe combines modern styling with carefully considered interior features, offering an attractive solution for homeowners exploring additional family accommodation.</p>
@@ -43,7 +44,7 @@
 
     <section class="anx-story-specs">
         <div class="container bs-container-2">
-            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+            <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
             <div class="anx-story-specs__heading"><h2 class="bs-sec-title-4">Key features of this contemporary garden annexe</h2><p class="bs-p-4">A carefully considered specification that makes everyday living comfortable within a compact footprint.</p></div>
             <div class="anx-story-specs__grid">
                 <article><span>01</span><div><h3>Dimensions</h3><p>9.2m x 3.5m, providing approximately 32.2m² of external footprint.</p></div></article>
@@ -95,7 +96,7 @@
     <section class="anx-story-detail-video">
         <div class="container bs-container-2">
             <div class="anx-story-detail-video__heading"><span class="anx-eyebrow">Client handover</span><h2>See how thoughtful design brings the project together</h2><p>Join Matt as he walks through this completed contemporary garden annexe with our clients, exploring the finished accommodation and highlighting the craftsmanship, finishes and practical features of this bespoke garden building.</p></div>
-            <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/16wnYRjph90?autoplay=1&amp;rel=0" aria-label="Play the 9.2m x 3.5m contemporary annexe story"><img src="{{ url('frontend/assets/testimonials/bournemouth-aerial.jpg') }}" alt="Aerial view of the contemporary granny annexe client handover"><span><i class="fa-solid fa-play"></i></span></button>
+            <button type="button" class="anx-story-detail-video__frame js-anx-story" data-video="https://www.youtube.com/embed/16wnYRjph90?autoplay=1&amp;rel=0" aria-label="Play the 9.2m x 3.5m contemporary annexe story"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/bournemouth-aerial.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/bournemouth-aerial.jpg') }}" alt="Aerial view of the contemporary granny annexe client handover"><span><i class="fa-solid fa-play"></i></span></button>
         </div>
     </section>
 

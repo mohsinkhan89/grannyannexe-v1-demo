@@ -1,13 +1,14 @@
 @extends('frontend.layouts.master')
 
-@section('title', '13.5m x 6.5m Luxury Two Bedroom Granny Annexe Client Handover | The Granny Annexe Company')
+@section('title', '13.5m x 6.5m Luxury Two Bedroom Granny Annexe Client Handover')
 @section('metas')
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/testimonials/sidcup-aerial.jpg'))
     <meta name="description" content="Explore this spacious 87.75m² two-bedroom luxury granny annexe with triple-glazed bifold doors, fitted kitchen, shower room and additional WC.">
 @endsection
 
 @section('content')
     <section class="anx-story-detail-hero">
-        <img src="{{ url('frontend/assets/testimonials/sidcup-aerial.jpg') }}" alt="Aerial view of the Sidcup two-bedroom luxury granny annexe" class="anx-story-detail-hero__image">
+        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/sidcup-aerial.jpg'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/sidcup-aerial.jpg') }}" alt="Aerial view of the Sidcup two-bedroom luxury granny annexe" class="anx-story-detail-hero__image">
         <div class="anx-story-detail-hero__overlay"></div>
         <div class="container bs-container-1 anx-story-detail-hero__content">
             <span class="anx-eyebrow anx-eyebrow--light">Real client experience</span>
@@ -18,7 +19,7 @@
 
     <section class="anx-story-detail-main"><div class="container bs-container-2"><div class="anx-story-detail-main__grid">
         <div class="anx-story-detail-main__copy">
-            <h5 class="bs-subtitle-4"><span class="text">Spacious contemporary living</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+            <h5 class="bs-subtitle-4"><span class="text">Spacious contemporary living</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
             <h2 class="bs-sec-title-4">Space, style and modern comfort for family living</h2>
             <p>This impressive 13.5m x 6.5m luxury annexe demonstrates how bespoke garden accommodation can provide a spacious, stylish and practical environment within the grounds of an existing family home.</p>
             <p>With approximately 87.75m² of external footprint, its generous accommodation is well suited to multi-generational living or additional space for elderly parents and adult family members.</p>
@@ -42,7 +43,7 @@
     </div></section>
 
     <section class="anx-story-specs"><div class="container bs-container-2">
-        <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img src="{{ url('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
+        <h5 class="bs-subtitle-4"><span class="text">Project specification</span><span class="icon"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/illus/subtitle-4-icon-2.svg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/illus/subtitle-4-icon-2.svg') }}" alt=""></span></h5>
         <div class="anx-story-specs__heading"><h2 class="bs-sec-title-4">Key features of this luxury two-bedroom annexe</h2><p class="bs-p-4">A substantial, carefully planned home with premium glazing, complete facilities and flexible family accommodation.</p></div>
         <div class="anx-story-specs__grid">
             <article><span>01</span><div><h3>Dimensions</h3><p>13.5m x 6.5m, providing approximately 87.75m² of external footprint.</p></div></article>
@@ -66,7 +67,7 @@
         <div class="anx-story-detail-main__copy"><span class="anx-eyebrow">Multi-generational families</span><h2 class="bs-sec-title-4">Flexibility, independence and family support</h2><p>A second bedroom can serve visiting relatives, overnight guests, hobbies or a home office, while separation between sleeping and living areas creates a familiar residential layout.</p><p>This project shows how a bespoke two-bedroom annexe can balance privacy and independence with proximity to loved ones, subject to planning circumstances and legal requirements.</p></div>
     </div></div></section>
 
-    <section class="anx-story-detail-video"><div class="container bs-container-2"><div class="anx-story-detail-video__heading"><span class="anx-eyebrow">Client handover</span><h2>Explore this completed luxury two-bedroom annexe</h2><p>Join Matt as he hands over the annexe and explores how generous living space, premium finishes and thoughtful design come together for multi-generational family living.</p></div><div class="anx-story-detail-video__frame"><img src="{{ url('frontend/assets/testimonials/sidcup-aerial.jpg') }}" alt="Sidcup luxury two-bedroom granny annexe client handover"></div></div></section>
+    <section class="anx-story-detail-video"><div class="container bs-container-2"><div class="anx-story-detail-video__heading"><span class="anx-eyebrow">Client handover</span><h2>Explore this completed luxury two-bedroom annexe</h2><p>Join Matt as he hands over the annexe and explores how generous living space, premium finishes and thoughtful design come together for multi-generational family living.</p></div><div class="anx-story-detail-video__frame"><img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/testimonials/sidcup-aerial.jpg'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/testimonials/sidcup-aerial.jpg') }}" alt="Sidcup luxury two-bedroom granny annexe client handover"></div></div></section>
 
     <section class="anx-story-detail-cta"><div class="container bs-container-2"><div><span class="anx-eyebrow anx-eyebrow--light">Start your own story</span><h2>Could an annexe transform life for your family?</h2><p>Talk to our friendly team about your garden, your ideas and the people you want to bring closer.</p></div><a href="{{ route('contact') }}" class="bs-btn-1 onhover-border"><span class="text">PLAN YOUR ANNEXE</span><span class="shape"></span></a></div></section>
 @endsection

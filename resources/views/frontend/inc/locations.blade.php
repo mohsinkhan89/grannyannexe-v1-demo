@@ -28,7 +28,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('londonDetails') }}" aria-label="View granny annexes in London">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/london.webp') }}" alt="london img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/london.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/london.webp') }}" alt="london img">
                             </div>
                             <h5 class="bs-h-1 title">London</h5>
                             <p class="bs-p-1 disc">Granny Annexe Modular London</p>
@@ -39,7 +39,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('manchesterDetails') }}" aria-label="View granny annexes in Manchester">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/manchister.webp') }}" alt="manchister img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/manchister.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/manchister.webp') }}" alt="manchister img">
                             </div>
                             <h5 class="bs-h-1 title">Manchester</h5>
                             <p class="bs-p-1 disc">Granny Annexes Modular Manchester</p>
@@ -52,7 +52,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('birminghamDetails') }}" aria-label="View granny annexes in Birmingham">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/birmingham.webp') }}" alt="birmingham img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/birmingham.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/birmingham.webp') }}" alt="birmingham img">
                             </div>
                             <h5 class="bs-h-1 title">Birmingham</h5>
                             <p class="bs-p-1 disc">Granny Annexes Modular Birmingham</p>
@@ -66,7 +66,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('nottinghamDetails') }}" aria-label="View granny annexes in Nottingham">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/nottingham.webp') }}" alt="nottingham granny annexe img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/nottingham.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/nottingham.webp') }}" alt="nottingham granny annexe img">
                             </div>
                             <h5 class="bs-h-1 title">Nottingham</h5>
                             <p class="bs-p-1 disc">Bespoke Garden Annexes Nottingham</p>
@@ -77,7 +77,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('coventryDetails') }}" aria-label="View granny annexes in Coventry">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/coventry.webp') }}" alt="coventry granny annexe img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/coventry.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/coventry.webp') }}" alt="coventry granny annexe img">
                             </div>
                             <h5 class="bs-h-1 title">Coventry</h5>
                             <p class="bs-p-1 disc">Bespoke Garden Annexes Coventry</p>
@@ -88,7 +88,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('derbyDetails') }}" aria-label="View granny annexes in Derby">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/derby.webp') }}" alt="derby granny annexe img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/derby.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/derby.webp') }}" alt="derby granny annexe img">
                             </div>
                             <h5 class="bs-h-1 title">Derby</h5>
                             <p class="bs-p-1 disc">Bespoke Garden Living Derby</p>
@@ -99,7 +99,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('leicesterDetails') }}" aria-label="View granny annexes in Leicester">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/leicester.webp') }}" alt="leicester granny annexe img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/leicester.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/leicester.webp') }}" alt="leicester granny annexe img">
                             </div>
                             <h5 class="bs-h-1 title">Leicester</h5>
                             <p class="bs-p-1 disc">Bespoke Garden Annexes Leicester</p>
@@ -110,7 +110,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('tamworthDetails') }}" aria-label="View granny annexes in Tamworth">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/tamworth.webp') }}" alt="tamworth granny annexe img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/tamworth.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/tamworth.webp') }}" alt="tamworth granny annexe img">
                             </div>
                             <h5 class="bs-h-1 title">Tamworth</h5>
                             <p class="bs-p-1 disc">Bespoke Garden Living Tamworth</p>
@@ -121,7 +121,7 @@
                     <div class="bs-office-1-card wa-clip-left-right">
                         <a class="location-card-link" href="{{ route('worcesterDetails') }}" aria-label="View granny annexes in Worcester">
                             <div class="card-img wa-fix wa-img-cover">
-                                <img src="{{ url('frontend/assets/img/location/worcester.webp') }}" alt="worcester granny annexe img">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/location/worcester.webp'), true, '(max-width: 767px) 100vw, 33vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/location/worcester.webp') }}" alt="worcester granny annexe img">
                             </div>
                             <h5 class="bs-h-1 title">Worcester</h5>
                             <p class="bs-p-1 disc">Bespoke Garden Annexes Worcester</p>
@@ -137,7 +137,7 @@
             </div>
 
             {{-- <div class="bs-office-1-bg-img wa-fix">
-                <img class="wa-slideInUp" src="{{url('frontend/assets/img/office/o1-bg-img-1.png')}}" alt="">
+                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/office/o1-bg-img-1.png'), true, '(max-width: 767px) 100vw, 33vw') !!} class="wa-slideInUp" src="{{ \App\Support\Seo::asset('frontend/assets/img/office/o1-bg-img-1.png') }}" alt="">
             </div> --}}
 
         </div>

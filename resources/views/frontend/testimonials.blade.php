@@ -9,8 +9,8 @@
 @section('content')
     <section class="breadcrumb-area wa-p-relative">
         <div class="breadcrumb-bg-img wa-fix wa-img-cover">
-            <img class="wa-parallax-img" loading="lazy" decoding="async"
-                src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp') }}"
+            <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp'), false, '100vw', true) !!} class="wa-parallax-img"
+                src="{{ \App\Support\Seo::asset('frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp') }}"
                 alt="Client testimonials and completed granny annexes">
         </div>
         <div class="container bs-container-1">

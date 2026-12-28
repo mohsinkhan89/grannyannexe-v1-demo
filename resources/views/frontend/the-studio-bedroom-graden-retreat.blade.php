@@ -1,13 +1,14 @@
 @extends('frontend/layouts/master')
 
 @section('metas')
-    <meta name="title" content="The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe | Garden Living">
+    @php($socialImage = \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/hero-section-img-new.png'))
+    <meta name="title" content="The Garden Retreat - 6.5m x 6.5m One-Bedroom Granny Annexe">
     <meta name="description"
-        content="Explore The Garden Studio, our 5.5m x 4m open-plan granny annexe. Fully insulated, turnkey steel frame garden rooms built to BS3632 residential standards with triple glazing included.">
-    <meta property="og:title" content="The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe">
+        content="Explore The Garden Retreat, our 6.5m x 6.5m one-bedroom granny annexe. Fully insulated, turnkey steel frame garden rooms built to BS3632 residential standards with triple glazing included.">
+    <meta property="og:title" content="The Garden Retreat - 6.5m x 6.5m One-Bedroom Granny Annexe">
     <meta property="og:description"
         content="Discover our luxury turnkey steel-frame granny annexe. Warm, quiet, energy-efficient, and fully fitted.">
-    <meta name="twitter:title" content="The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe">
+    <meta name="twitter:title" content="The Garden Retreat - 6.5m x 6.5m One-Bedroom Granny Annexe">
     <meta name="twitter:description"
         content="Discover our luxury turnkey steel-frame granny annexe. Warm, quiet, energy-efficient, and fully fitted.">
 @endsection
@@ -19,20 +20,21 @@
 
         "@type":"Service",
 
-        "name":"Garden Studio",
+        "name":"Garden Retreat",
 
         "provider":{
         "@type":"Organization",
+        "@id":"https://www.grannyannexecompany.co.uk/#organization",
         "name":"The Granny Annexe Company"
         },
 
-        "serviceType":"Garden Studio Installation"
+        "serviceType":"Garden Retreat Installation"
         }
     </script>
 @endsection
 
 @section('title')
-    The Garden Studio - 5.5m x 4m Open-Plan Granny Annexe | Garden Living
+    The Garden Retreat - 6.5m x 6.5m One-Bedroom Granny Annexe
 @endsection
 
 @section('css')
@@ -63,7 +65,7 @@
                             </div>
 
                             <p class="gl-hero-desc wa-fadeInUp">
-                                The Garden Retreat has been designed as a fully self-contained luxury granny annexe finished to a high residential standard. Unlike many basic garden rooms or shell-only structures, our pricing includes the essential elements required to create a comfortable, year-round home ready for everyday living. 
+                                The Garden Retreat has been designed as a fully self-contained luxury granny annexe finished to a high residential standard. Unlike many basic garden rooms or shell-only structures, our pricing includes the essential elements required to create a comfortable, year-round home ready for everyday living.
                             </p>
 
                             <div class="gl-hero-actions">
@@ -93,8 +95,8 @@
                     <div class="col-lg-7 col-md-12">
                         <div class="gl-hero-image-container wa-fadeInRight">
                             <div class="gl-hero-image-wrapper wa-fadeInUp">
-                                <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/hero-section-img-new.png') }}"
-                                    alt="The Garden Studio Annexe Exterior Render" class="gl-img-fluid">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/hero-section-img-new.png'), false, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/hero-section-img-new.png') }}"
+                                    alt="The Garden Retreat Annexe Exterior Render" class="gl-img-fluid">
                             </div>
                         </div>
                     </div>
@@ -196,11 +198,11 @@
                             <div class="gl-floorplan-vector-container">
                                 <div class="gl-floorplan-card">
                                     <div class="img">
-                                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/floorplan-map.webp') }}"
+                                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/floorplan-map.webp'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/floorplan-map.webp') }}"
                                             alt="">
                                     </div>
                                     <div class="img floorplan-details">
-                                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/floorplan-details-new-01.png') }}"
+                                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/floorplan-details-new-01.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/floorplan-details-new-01.png') }}"
                                             alt="">
                                     </div>
                                 </div>
@@ -212,8 +214,8 @@
                 <!-- Tab 3: Living Area (Generated image) -->
                 <div class="gl-tab-panel" id="tab-living">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}"
-                            alt="Garden Studio Living Area Render" class="gl-panel-img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-living.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}"
+                            alt="Garden Retreat Living Area Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Warm, bright, and highly insulated living quarters customized
                             with real wood floors.</div>
                     </div>
@@ -222,8 +224,8 @@
                 <!-- Tab 4: Kitchen (Generated image) -->
                 <div class="gl-tab-panel" id="tab-kitchen">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}"
-                            alt="Garden Studio Kitchen Render" class="gl-panel-img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}"
+                            alt="Garden Retreat Kitchen Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Sleek bespoke kitchenette with induction hob, integrated
                             fridge-freezer, and solid counters.</div>
                     </div>
@@ -232,8 +234,8 @@
                 <!-- Tab 5: Shower Room (Generated image) -->
                 <div class="gl-tab-panel" id="tab-shower">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}"
-                            alt="Garden Studio Shower Room Render" class="gl-panel-img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}"
+                            alt="Garden Retreat Shower Room Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Fully fitted shower room with durable Aquapanel finish,
                             instant hot water, and black fixtures.</div>
                     </div>
@@ -242,8 +244,8 @@
                 <!-- Tab 6: Bedroom View (Premium Unsplash image) -->
                 <div class="gl-tab-panel" id="tab-bedroom">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
-                            alt="Garden Studio Bedroom Layout" class="gl-panel-img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
+                            alt="Garden Retreat Bedroom Layout" class="gl-panel-img">
                         <div class="gl-panel-caption">Multi-functional open plan layout that accommodates a full
                             double-bed setup comfortably.</div>
                     </div>
@@ -252,8 +254,8 @@
                 <!-- Tab 7: External View (Generated image) -->
                 <div class="gl-tab-panel" id="tab-external">
                     <div class="gl-panel-image-wrap">
-                        <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}"
-                            alt="Garden Studio External Twilight Render" class="gl-panel-img">
+                        <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}"
+                            alt="Garden Retreat External Twilight Render" class="gl-panel-img">
                         <div class="gl-panel-caption">Contemporary external appearance with vertical cladding and
                             matching anthracite double doors.</div>
                     </div>
@@ -269,33 +271,33 @@
             <div class="gl-gallery-grid wa-fadeInUp">
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}" class="gl-gallery-item wa-fadeInUp"
-                    data-fancybox="garden-gallery" data-caption="Garden Studio Cozy Living Area">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}" alt="Living Room Closeup">
+                    data-fancybox="garden-gallery" data-caption="Garden Retreat Cozy Living Area">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-living.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}" alt="Living Room Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}" class="gl-gallery-item wa-fadeInUp"
                     data-fancybox="garden-gallery" data-caption="Fully Customisable Kitchenette">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}" alt="Kitchen Closeup">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}" alt="Kitchen Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}" class="gl-gallery-item wa-fadeInUp"
                     data-fancybox="garden-gallery" data-caption="Spacious Walk-in Shower Cabin">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}" alt="Shower Room Closeup">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}" alt="Shower Room Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
                     class="gl-gallery-item wa-fadeInUp" data-fancybox="garden-gallery" data-caption="Cozy Double Bedroom Layout">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
                         alt="Bedroom Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
                 <a href="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" class="gl-gallery-item wa-fadeInUp"
-                    data-fancybox="garden-gallery" data-caption="The Garden Studio External Twilight View">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" alt="External Closeup">
+                    data-fancybox="garden-gallery" data-caption="The Garden Retreat External Twilight View">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" alt="External Closeup">
                     <div class="gl-gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                 </a>
 
@@ -347,16 +349,16 @@
                                 <h4 class="gl-spec-col-title"><span class="gl-col-icon"><i
                                             class="fa-solid fa-check"></i></span> WINDOWS & DOORS</h4>
                                 <ul class="gl-spec-col-list font-medium">
-                                    <li><i class="fa-solid fa-check"></i> 
+                                    <li><i class="fa-solid fa-check"></i>
                                         1 x 1500mm x 2100mm Anthracite Grey Triple Glazed uPVC French Door
                                     </li>
-                                     <li><i class="fa-solid fa-check"></i> 
+                                     <li><i class="fa-solid fa-check"></i>
                                         2 x 1300mm x 1200mm Anthracite Grey Triple Glazed uPVC Functional Windows
                                     </li>
-                                    <li><i class="fa-solid fa-check"></i> 
+                                    <li><i class="fa-solid fa-check"></i>
                                         1 x 600mm x 1200mm Anthracite Grey Triple Glazed uPVC Functional Windows
                                     </li>
-                                    <li><i class="fa-solid fa-check"></i> 
+                                    <li><i class="fa-solid fa-check"></i>
                                         The larger glazing package allows natural light to flood the living accommodation whilst providing excellent thermal performance and ventilation throughout the annexe.
                                     </li>
                                 </ul>
@@ -412,7 +414,7 @@
                                     <li><i class="fa-solid fa-check"></i> 10-year structural warranty</li>
                                 </ul>
                             </div>
-                           
+
                         </div>
                     </div>
                     <div class="gl-spec-slider-controls">
@@ -457,17 +459,17 @@
                             </b>
                         </p>
                         <p class="gl-benefits-text wa-fadeInUp">
-                            Spacious, beautifully designed and exceptionally versatile, The Garden Retreat has been created for families seeking a larger, more comfortable granny annexe for full-time independent living. Offering significantly more internal space than a traditional studio annexe, this design provides the perfect balance between practicality, privacy and modern luxury.  
+                            Spacious, beautifully designed and exceptionally versatile, The Garden Retreat has been created for families seeking a larger, more comfortable granny annexe for full-time independent living. Offering significantly more internal space than a traditional studio annexe, this design provides the perfect balance between practicality, privacy and modern luxury.
                         </p>
                         <p class="gl-benefits-text wa-fadeInUp">
-                            Featuring a generous double bedroom, dedicated shower room and spacious open-plan lounge, dining and kitchen area, The Garden Retreat delivers all the comfort and functionality of a modern bungalow within a garden setting. The thoughtfully designed layout creates clearly defined living spaces whilst maintaining a bright, open and welcoming atmosphere throughout.  
-                            Large areas of glazing maximise natural light and strengthen the connection between the interior and surrounding garden, helping the annexe feel even larger than its footprint suggests.  
+                            Featuring a generous double bedroom, dedicated shower room and spacious open-plan lounge, dining and kitchen area, The Garden Retreat delivers all the comfort and functionality of a modern bungalow within a garden setting. The thoughtfully designed layout creates clearly defined living spaces whilst maintaining a bright, open and welcoming atmosphere throughout.
+                            Large areas of glazing maximise natural light and strengthen the connection between the interior and surrounding garden, helping the annexe feel even larger than its footprint suggests.
                         </p>
                         <p class="gl-benefits-text wa-fadeInUp">
-                            Built using our advanced light gauge steel frame system and finished to BS3632 residential standard, The Garden Retreat offers exceptional thermal performance, structural durability and year-round comfort. Triple glazing, high-performance insulation and smart electric heating ensure the annexe remains warm during winter, cool during summer and highly energy efficient throughout the year.  
+                            Built using our advanced light gauge steel frame system and finished to BS3632 residential standard, The Garden Retreat offers exceptional thermal performance, structural durability and year-round comfort. Triple glazing, high-performance insulation and smart electric heating ensure the annexe remains warm during winter, cool during summer and highly energy efficient throughout the year.
                         </p>
                         <p class="gl-benefits-text wa-fadeInUp">
-                            This luxury granny annexe is particularly well suited to elderly relatives, live-in family members and homeowners seeking a practical long-term independent living solution.  
+                            This luxury granny annexe is particularly well suited to elderly relatives, live-in family members and homeowners seeking a practical long-term independent living solution.
                         </p>
                         <!-- Grid of 4 Small Key Indicators -->
                         <div class="gl-indicators-grid wa-fadeInUp">
@@ -502,7 +504,7 @@
                                     <h4>OLDER FAMILY MEMBERS</h4>
                                 </div>
                                 <P>
-                                    The Garden Studio is an excellent solution for:
+                                    The Garden Retreat is an excellent solution for:
                                 </P>
                                 <ul class="gl-perfect-list">
                                     <li><i class="fa-solid fa-check"></i> Elderly parents wanting to remain close to family whilst maintaining independence</li>
@@ -540,7 +542,7 @@
             </div>
         </div>
     </section>
-    
+
     <!-- EXTERNAL APPEARANCE & GLAZING SECTION -->
     <section class="gl-glazing py-lg-5 py-4 wa-fadeInUp">
         <div class="container-fluid px-lg-5  px-md-4 px-4">
@@ -551,7 +553,7 @@
                     <div class="gl-glazing-details wa-fadeInUp">
                         <h2 class="gl-glazing-title wa-split-right wa-capitalize">EXTERNAL APPEARANCE & GLAZING</h2>
                         <p class="gl-glazing-desc wa-fadeInUp">
-                            The Garden Studio has been designed with a clean contemporary appearance which blends
+                            The Garden Retreat has been designed with a clean contemporary appearance which blends
                             beautifully into both modern and traditional garden settings.
                         </p>
 
@@ -578,7 +580,7 @@
                             <li class="wa-fadeInUp">
                                 <span class="gl-gl-bullet"><i class="fa-solid fa-check"></i></span>
                                 <span>
-                                    <strong>1 x 600mm x 500mm Anthracite Grey Triple Glazed uPVC Functional Window</strong> 
+                                    <strong>1 x 600mm x 500mm Anthracite Grey Triple Glazed uPVC Functional Window</strong>
                                     <p>
                                         Ideal for additional ventilation whilst maintaining privacy.
                                     </p>
@@ -598,9 +600,9 @@
                             <a href="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-card-img.png') }}"
                                 class="gl-external-fancybox"
                                 data-fancybox="external-gallery"
-                                data-caption="Garden Studio External Glazing Setup">
-                                <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-card-img.png') }}"
-                                    alt="Garden Studio External Glazing Setup" class="gl-img-fluid glazing-img rounded">
+                                data-caption="Garden Retreat External Glazing Setup">
+                                <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-card-img.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-card-img.png') }}"
+                                    alt="Garden Retreat External Glazing Setup" class="gl-img-fluid glazing-img rounded">
                             </a>
                         </div>
 
@@ -610,7 +612,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Wood cladding closeup">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-bedroom.png') }}"
                                         alt="Wood cladding closeup">
                                 </a>
                             </div>
@@ -618,7 +620,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Inside glazing view">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-living.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-living.png') }}"
                                         alt="Inside glazing view">
                                 </a>
                             </div>
@@ -626,7 +628,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Steel frame closeup">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-kitchen.png') }}"
                                         alt="Steel frame closeup">
                                 </a>
                             </div>
@@ -634,7 +636,7 @@
                                 <a href="#"
                                     class="gl-external-fancybox"
                                     data-caption="Door handle details">
-                                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}"
+                                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-washroom.png') }}"
                                         alt="Door handle details">
                                 </a>
                             </div>
@@ -708,11 +710,11 @@
         <div class="container-fluid px-0">
             <div class="gl-bottom-cta-wrap shadow-2xl wa-fadeInUp">
                 <div class="gl-cta-inner-bg wa-fadeInUp">
-                    <img src="{{ url('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" alt="">
+                    <img {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/garden-living/badroom-6x/studio-external.png'), true, '100vw') !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/garden-living/badroom-6x/studio-external.png') }}" alt="">
                 </div>
                 <div class="gl-cta-content wa-fadeInUp">
                     <div class="gl-bottom-tile-para d-flex flex-column wa-fadeInUp">
-                        <h2 class="gl-cta-title wa-split-right wa-capitalize">Could The Garden Studio Work In Your Garden?</h2>
+                        <h2 class="gl-cta-title wa-split-right wa-capitalize">Could The Garden Retreat Work In Your Garden?</h2>
                         <p class="gl-cta-desc wa-fadeInUp">Book a free consultation and explore whether this compact annexe design
                             could work for your family and lifestyle.</p>
                     </div>
