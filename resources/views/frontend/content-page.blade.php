@@ -85,7 +85,7 @@
 @endsection
 
 @section('content')
-    <main class="privacy-policy-page">
+    <div class="privacy-policy-page">
         <section class="breadcrumb-area wa-p-relative">
             <div class="breadcrumb-bg-img wa-fix wa-img-cover">
                 <img class="wa-parallax-img" src="{{ url('frontend/assets/img/breadcrumb/breadcrumb-about.webp') }}"
@@ -114,7 +114,7 @@
                 {!! $ContentPageDetails->description !!}
             </div>
         </section>
-    </main>
+    </div>
 @endsection
 
 @section('js')

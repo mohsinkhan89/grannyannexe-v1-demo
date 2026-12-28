@@ -10,6 +10,14 @@ import json
 
 public = Path('public')
 paths = [
+    'frontend/assets/img/hero/05.jpg',
+    'frontend/assets/img/gallery/16.jpg',
+    'frontend/assets/img/hero/03-new.webp',
+    'frontend/assets/img/hero/04.webp',
+    'frontend/assets/img/comfort/triple-glazing.png',
+    'frontend/assets/img/comfort/insulation.jpg',
+    'frontend/assets/img/comfort/energy-efficiency.jpg',
+    'frontend/assets/img/comfort/noise-reduction.jpg',
     'frontend/assets/img/breadcrumb/breadcrumb-gallery-new.webp',
     'frontend/assets/img/breadcrumb/breadcrumb-pricing-new.webp',
     'frontend/assets/img/hero/01-new.webp',

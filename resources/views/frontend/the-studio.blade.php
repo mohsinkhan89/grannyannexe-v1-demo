@@ -28,7 +28,7 @@
 @endsection
 
 @section('content')
-    <main class="studio-listing-page">
+    <div class="studio-listing-page">
         <!-- breadcrumb-start -->
         <section class="breadcrumb-area wa-p-relative studio-listing-hero" >
             <div class="breadcrumb-bg-img wa-fix wa-img-cover">
@@ -173,5 +173,5 @@
         <!-- work-end -->
 
         @include('frontend.inc.conabout-banner')
-    </main>
+    </div>
 @endsection

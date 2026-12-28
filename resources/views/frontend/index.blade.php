@@ -200,7 +200,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/05.jpg') }}"
+                                    <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/05.jpg'), false, '100vw', false, 960) !!} fetchpriority="high" src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/05.jpg') }}"
                                         alt="Hero First Banner">
                                 </div>
                             </div>
@@ -210,7 +210,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero First Banner" src="{{ url('frontend/assets/img/gallery/16.jpg') }}"
+                                    <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/16.jpg'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}"
                                         alt="Hero First Banner">
                                 </div>
                             </div>
@@ -220,7 +220,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/01-new.webp') }}"
+                                    <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/01-new.webp'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp') }}"
                                         alt="Hero First Banner">
                                 </div>
                             </div>
@@ -230,7 +230,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero Second Banner" src="{{ url('frontend/assets/img/hero/03-new.webp') }}"
+                                    <img title="Hero Second Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/03-new.webp'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/03-new.webp') }}"
                                         alt="Hero Second Banner">
                                 </div>
                             </div>
@@ -240,7 +240,7 @@
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-img-item ">
                                 <div class="main-img wa-img-cover">
-                                    <img title="Hero Third Banner" src="{{ url('frontend/assets/img/hero/04.webp') }}"
+                                    <img title="Hero Third Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/04.webp'), true, '100vw', false, 960) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/04.webp') }}"
                                         alt="Hero Third Banner">
                                 </div>
                             </div>
@@ -256,7 +256,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/05.jpg') }}"
+                                <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/05.jpg'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/05.jpg') }}"
                                     alt="Hero First Banner">
                             </div>
                         </div>
@@ -264,7 +264,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero First Banner" src="{{ url('frontend/assets/img/gallery/16.jpg') }}"
+                                <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/gallery/16.jpg'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/gallery/16.jpg') }}"
                                     alt="Hero First Banner">
                             </div>
                         </div>
@@ -272,7 +272,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero First Banner" src="{{ url('frontend/assets/img/hero/01-new.webp') }}"
+                                <img title="Hero First Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/01-new.webp'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/01-new.webp') }}"
                                     alt="Hero First Banner">
                             </div>
                         </div>
@@ -280,7 +280,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero Second Banner" src="{{ url('frontend/assets/img/hero/03-new.webp') }}"
+                                <img title="Hero Second Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/03-new.webp'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/03-new.webp') }}"
                                     alt="Hero Second Banner">
                             </div>
                         </div>
@@ -288,7 +288,7 @@
                         <!-- single-slide -->
                         <div class="swiper-slide">
                             <div class="bs-hero-4-slider-thum-item wa-img-cover wa-fix">
-                                <img title="Hero Third Banner" src="{{ url('frontend/assets/img/hero/04.webp') }}"
+                                <img title="Hero Third Banner" {!! \App\Support\Seo::imageAttributes(url('frontend/assets/img/hero/04.webp'), true, '(max-width: 575px) 180px, 220px', false) !!} src="{{ \App\Support\Seo::asset('frontend/assets/img/hero/04.webp') }}"
                                     alt="Hero Third Banner">
                             </div>
                         </div>
@@ -870,7 +870,7 @@
                 <div class="spinner"></div>
                 <p>Loading video...</p>
             </div>
-            <video id="modalVideo" class="w-100 h-100" controls preload="metadata" playsinline>
+            <video id="modalVideo" class="w-100 h-100" controls preload="none" playsinline>
                 <source id="modalVideoSource" src="data:video/mp4;base64," type="video/mp4">
                 Your browser does not support the video tag.
             </video>
@@ -1351,6 +1351,7 @@
 @section('js')
     <!-- Swiper JS -->
     <script>
+        waWhenNear(document.querySelector('.BlogSwiper'), function () {
         var partnerSwiper = new Swiper('.BlogSwiper', {
             // slidesPerView: 2,
             spaceBetween: 20,
@@ -1383,7 +1384,9 @@
                 }
             }
         });
+        });
 
+        waWhenNear(document.querySelector('.ClientVideoSwiper'), function () {
         var clientVideoSwiper = new Swiper('.ClientVideoSwiper', {
             spaceBetween: 20,
             loop: true,
@@ -1406,6 +1409,7 @@
                     slidesPerView: 3
                 }
             }
+        });
         });
 
         // Lazy load and autoplay videos when they come into view
@@ -1455,21 +1459,7 @@
             let activeVideoRequest = null;
             let videoLoadToken = 0;
 
-            // Preload video metadata only
-            function preloadVideo(videoSrc) {
-                const video = document.createElement('video');
-                video.preload = 'metadata';
-                video.src = videoSrc;
-            }
-
-            // Preload all videos on page load
-            videoCards.forEach(card => {
-                const videoSrc = card.getAttribute('data-video-src');
-                if (card.getAttribute('data-video-type') !== 'youtube') {
-                    preloadVideo(videoSrc);
-                }
-            });
-
+            // Fetch video only when the visitor opens its player.
             async function getSeekableVideoUrl(videoSrc, signal) {
                 if (seekableVideoUrls.has(videoSrc)) {
                     return seekableVideoUrls.get(videoSrc);

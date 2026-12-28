@@ -78,7 +78,7 @@ class SeoAuditTest extends TestCase
             preg_match('#<head>(.*?)</head>#s', $html, $head);
             $this->assertStringNotContainsString('<iframe', $head[1]);
             $this->assertStringNotContainsString('gtm.js?id=G-4ZHTHG51SF', $html);
-            $this->assertSame(1, substr_count($html, '/css/swiper-bundle.min.css'));
+            $this->assertSame(1, substr_count($html, '/css/site.min.css'));
             $this->assertSame(1, substr_count($html, '/js/swiper-bundle.min.js'));
             $this->assertSame(1, preg_match_all('/<h1\b/i', $html));
             $this->assertMatchesRegularExpression('/<meta name="description"\s+content="[^"]+"/', $head[1]);

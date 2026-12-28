@@ -12890,3 +12890,8 @@ div:where(.swal2-icon).swal2-success [class^=swal2-success-line] {
         zoom: 0.9;
     }
 }
+
+/* Keep decorative artwork undistorted inside its existing layout boxes. */
+.comfort-banner-icon img,
+.bs-about-4-content .illus img,
+.bs-about-4-right .illus-2 img { object-fit: contain; }

@@ -3,4 +3,4 @@ Allow: /
 
 Sitemap: https://grannyannexecompany.co.uk/sitemap.xml
  
-llms: https://grannyannexecompany.co.uk/llms.txt
+# AI-readable site summary: https://grannyannexecompany.co.uk/llms.txt

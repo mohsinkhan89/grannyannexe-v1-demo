@@ -1,15 +1,40 @@
 <!doctype html>
 <html class="no-js" lang="en-GB">
     <head>
-        <!-- Google Tag Manager -->
-        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        <meta charset="utf-8">
+        <script>
+        // Optional tracking follows the existing cookie choice, once per page.
+        window.anxStartAnalytics = function () {
+            if (window.anxAnalyticsStarted) return;
+            window.anxAnalyticsStarted = true;
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
         j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-54RDC35J');</script>
-        <!-- End Google Tag Manager -->
+        })(window,document,'script','dataLayer','GTM-54RDC35J');
 
-        <meta charset="utf-8">
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '{{ setting("site.meta_pixel_code") }}');
+        fbq('track', 'PageView');
+
+            var hubspot = document.createElement('script');
+            hubspot.id = 'hs-script-loader';
+            hubspot.src = 'https://js-eu1.hs-scripts.com/147670011.js';
+            hubspot.async = true;
+            document.head.appendChild(hubspot);
+        };
+        try {
+            if (localStorage.getItem('cookie-consent') === '1') window.anxStartAnalytics();
+        } catch (error) { /* Storage unavailable: wait for the visitor's choice. */ }
+        </script>
+
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="robots" content="@yield('robots', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1')">
@@ -40,20 +65,7 @@
 
         <title>@yield('title')</title>
 
-        <!-- Meta Pixel Code -->
-        <script>
-        !function(f,b,e,v,n,t,s)
-        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-        n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t,s)}(window, document,'script',
-        'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '{{ setting("site.meta_pixel_code") }}');
-        fbq('track', 'PageView');
-        </script>
-        <!-- End Meta Pixel Code -->
+
         @yield('pixel-code')
 
 
@@ -82,37 +94,18 @@
         <link rel="preconnect" href="https://connect.facebook.net">
         <link rel="preconnect" href="https://cdn.jsdelivr.net">
         <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+        <link rel="preload" as="font" type="font/woff2" href="{{ url('frontend/assets/fonts/site/ebfcbb01c21e914d.woff2') }}" crossorigin>
 
 		<!-- all-CSS-link-here -->
         <link rel="canonical" href="{{ url()->current() }}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/bootstrap.min.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/swiper-bundle.min.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/all.min.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/flaticon_barsi.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/nice-select.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/animate.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/magnific-popup.css')}}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/main.css')}}?ref={{ setting('site.css') }}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/custom.css')}}?ref={{ setting('site.css') }}&amp;v={{ filemtime(public_path('frontend/assets/css/custom.css')) }}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/gallery.css')}}?ref={{ setting('site.css') }}">
-        <link rel="stylesheet" href="{{url('frontend/assets/css/cookie.css')}}?ref={{ setting('site.css') }}">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css">
-        {{-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css"> --}}
-        <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-        <!-- Link Swiper's CSS -->
-        @if(request()->routeIs('index'))
-            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
-        @endif
+        @php($styleBundle = request()->routeIs('index') ? 'home' : 'site')
+        <link rel="stylesheet" href="{{ url('frontend/assets/css/' . $styleBundle . '.min.css') }}?v={{ filemtime(public_path('frontend/assets/css/' . $styleBundle . '.min.css')) }}">
         @include('frontend.inc.whatsapp', ['stylesOnly' => true])
         @yield('css')
     </head>
 
     <body class="bs-home-4">
-        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54RDC35J" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         @yield('schema')
-        <noscript><img height="1" width="1" style="display:none"
-            src="https://www.facebook.com/tr?id={{ setting("site.meta_pixel_code") }}&ev=PageView&noscript=1"
-            alt=""></noscript>
         {{-- wa-fix --}}
         <div class="main-wrapper">
 
@@ -135,7 +128,9 @@
 
 
             @include('frontend.inc.header')
-            @yield('content')
+            <main id="main-content">
+                @yield('content')
+            </main>
             @yield('microformats')
             @include('frontend.inc.footer')
 
@@ -308,9 +303,10 @@
 
 
 		<!-- all-JS-link-here -->
+        <script src="{{ url('frontend/assets/js/near-viewport.js') }}?v={{ filemtime(public_path('frontend/assets/js/near-viewport.js')) }}"></script>
         <script src="{{url('frontend/assets/js/jquery-3.7.1.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/bootstrap.bundle.min.js')}}"></script>
-        <script @if(request()->routeIs('index')) defer @endif src="{{url('frontend/assets/js/swiper-bundle.min.js')}}"></script>
+        <script src="{{url('frontend/assets/js/swiper-bundle.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/wow.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/magnific-popup.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/SplitText.min.js')}}"></script>
@@ -320,12 +316,9 @@
         <script defer src="{{url('frontend/assets/js/waypoints.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/lenis.min.js')}}"></script>
         <script defer src="{{url('frontend/assets/js/ScrollTrigger.min.js')}}"></script>
-        <script defer src="{{url('frontend/assets/js/main.js')}}?ref={{ setting('site.js') }}"></script>
+        <script defer src="{{url('frontend/assets/js/main.js')}}?ref={{ setting('site.js') }}&amp;v={{ filemtime(public_path('frontend/assets/js/main.js')) }}"></script>
         <script defer src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
-        @if(request()->routeIs('index'))
-            <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-        @endif
-        <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+        <script src="{{ url('frontend/assets/js/booking-loader.js') }}?v={{ filemtime(public_path('frontend/assets/js/booking-loader.js')) }}"></script>
         <script>
             window.addEventListener('load', function() {
                 if (typeof Fancybox !== 'undefined') {
@@ -426,7 +419,7 @@
                     });
 
                     // check if accepted already
-                    if (localStorage.getItem('cookie-consent') === '1') {
+                    if (['0', '1'].includes(localStorage.getItem('cookie-consent'))) {
                         $('.cookie-popup-container').hide();
                         $('html').removeClass('cookie-blocked');
                     } else {
@@ -440,6 +433,7 @@
                         $('.cookie-popup-container').fadeOut(300);
                         $('html').removeClass('cookie-blocked');
                         localStorage.setItem('cookie-consent', '1');
+                        window.anxStartAnalytics();
                     });
 
                     // decline cookie
@@ -453,6 +447,7 @@
             }, 1000);
         </script>
         <script>
+            waWhenNear(document.querySelector('.AboutImgSwiper'), function () {
             var partnerSwiper = new Swiper('.AboutImgSwiper', {
                 slidesPerView: 3,
                 spaceBetween: 20,
@@ -478,8 +473,10 @@
                     }
                 }
             });
+            });
 
             // Team Slider
+            waWhenNear(document.querySelector('.bs-team-4-slider'), function () {
             var teamSwiper = new Swiper('.bs-team-4-slider', {
                 slidesPerView: 4,
                 spaceBetween: 20,
@@ -505,10 +502,11 @@
                     }
                 }
             });
+            });
         </script>
         @yield('js')
         @stack('anxExperienceScripts')
-        <script id="hs-script-loader" async defer src="//js-eu1.hs-scripts.com/147670011.js"></script>
+
     </body>
 </html>
 

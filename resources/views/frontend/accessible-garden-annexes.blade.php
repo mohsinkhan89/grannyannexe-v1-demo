@@ -58,7 +58,7 @@
         ];
     @endphp
 
-    <main class="aga-page">
+    <div class="aga-page">
         <section class="aga-hero" style="background-image: url('{{ url($assetBase . 'top-of-page-imagery.png') }}');">
             <div class="aga-hero__shade"></div>
             <div class="container bs-container-1">
@@ -441,7 +441,7 @@
             </div>
         </section>
 
-    </main>
+    </div>
 @endsection
 @section('js')
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>

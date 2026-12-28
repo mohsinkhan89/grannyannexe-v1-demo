@@ -52,6 +52,46 @@ return json_decode(<<<'JSON'
       "1600": "seo-images/c8ce0ed590d0804a-1600.webp"
     }
   },
+  "frontend/assets/img/comfort/energy-efficiency|jpg": {
+    "src": "seo-images/1e562bf6403b710a-1378.webp",
+    "width": 1378,
+    "height": 747,
+    "variants": {
+      "480": "seo-images/1e562bf6403b710a-480.webp",
+      "960": "seo-images/1e562bf6403b710a-960.webp",
+      "1378": "seo-images/1e562bf6403b710a-1378.webp"
+    }
+  },
+  "frontend/assets/img/comfort/insulation|jpg": {
+    "src": "seo-images/f3f59a6493a9716f-1395.webp",
+    "width": 1395,
+    "height": 733,
+    "variants": {
+      "480": "seo-images/f3f59a6493a9716f-480.webp",
+      "960": "seo-images/f3f59a6493a9716f-960.webp",
+      "1395": "seo-images/f3f59a6493a9716f-1395.webp"
+    }
+  },
+  "frontend/assets/img/comfort/noise-reduction|jpg": {
+    "src": "seo-images/da1f84a470a243fb-1380.webp",
+    "width": 1380,
+    "height": 883,
+    "variants": {
+      "480": "seo-images/da1f84a470a243fb-480.webp",
+      "960": "seo-images/da1f84a470a243fb-960.webp",
+      "1380": "seo-images/da1f84a470a243fb-1380.webp"
+    }
+  },
+  "frontend/assets/img/comfort/triple-glazing|png": {
+    "src": "seo-images/c18c76a725c0cabf-1425.webp",
+    "width": 1425,
+    "height": 706,
+    "variants": {
+      "480": "seo-images/c18c76a725c0cabf-480.webp",
+      "960": "seo-images/c18c76a725c0cabf-960.webp",
+      "1425": "seo-images/c18c76a725c0cabf-1425.webp"
+    }
+  },
   "frontend/assets/img/contact/contact-img|webp": {
     "src": "seo-images/66e45fc11ce0c8c4-1024.webp",
     "width": 1024,
@@ -80,6 +120,16 @@ return json_decode(<<<'JSON'
       "480": "seo-images/08ec6eee66f8dfde-480.webp",
       "960": "seo-images/08ec6eee66f8dfde-960.webp",
       "1600": "seo-images/08ec6eee66f8dfde-1600.webp"
+    }
+  },
+  "frontend/assets/img/gallery/16|jpg": {
+    "src": "seo-images/408e79e6de17f6bd-1600.webp",
+    "width": 1600,
+    "height": 1067,
+    "variants": {
+      "480": "seo-images/408e79e6de17f6bd-480.webp",
+      "960": "seo-images/408e79e6de17f6bd-960.webp",
+      "1600": "seo-images/408e79e6de17f6bd-1600.webp"
     }
   },
   "frontend/assets/img/garden-living/badroom-6x/hero-section-img-new|png": {
@@ -579,6 +629,36 @@ return json_decode(<<<'JSON'
       "480": "seo-images/4bda7eb4fb45eb52-480.webp",
       "960": "seo-images/4bda7eb4fb45eb52-960.webp",
       "1600": "seo-images/4bda7eb4fb45eb52-1600.webp"
+    }
+  },
+  "frontend/assets/img/hero/03-new|webp": {
+    "src": "seo-images/7f7eac7d9d210358-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": {
+      "480": "seo-images/7f7eac7d9d210358-480.webp",
+      "960": "seo-images/7f7eac7d9d210358-960.webp",
+      "1536": "seo-images/7f7eac7d9d210358-1536.webp"
+    }
+  },
+  "frontend/assets/img/hero/04|webp": {
+    "src": "seo-images/0c5fed61030f6fd6-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": {
+      "480": "seo-images/0c5fed61030f6fd6-480.webp",
+      "960": "seo-images/0c5fed61030f6fd6-960.webp",
+      "1536": "seo-images/0c5fed61030f6fd6-1536.webp"
+    }
+  },
+  "frontend/assets/img/hero/05|jpg": {
+    "src": "seo-images/bad2ed6c3ecd14a2-1600.webp",
+    "width": 1600,
+    "height": 1067,
+    "variants": {
+      "480": "seo-images/bad2ed6c3ecd14a2-480.webp",
+      "960": "seo-images/bad2ed6c3ecd14a2-960.webp",
+      "1600": "seo-images/bad2ed6c3ecd14a2-1600.webp"
     }
   },
   "frontend/assets/img/location/derby|webp": {

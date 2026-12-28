@@ -48,7 +48,7 @@ class Seo
         return asset($entry ? $entry['src'] : $path);
     }
 
-    public static function imageAttributes($source, $lazy = true, $sizes = '100vw', $includeDimensions = true)
+    public static function imageAttributes($source, $lazy = true, $sizes = '100vw', $includeDimensions = true, $minimumWidth = 0)
     {
         $path = parse_url($source, PHP_URL_PATH);
         $host = parse_url($source, PHP_URL_HOST);
@@ -60,7 +60,10 @@ class Seo
         if ($entry) {
             if ($includeDimensions) $attributes .= ' width="' . $entry['width'] . '" height="' . $entry['height'] . '"';
             $sources = [];
-            foreach ($entry['variants'] as $width => $variant) $sources[] = asset($variant) . ' ' . $width . 'w';
+            // Tall cover crops need more source pixels than their visible width.
+            foreach ($entry['variants'] as $width => $variant) {
+                if ($width >= min($minimumWidth, $entry['width'])) $sources[] = asset($variant) . ' ' . $width . 'w';
+            }
             $attributes .= ' srcset="' . e(implode(', ', $sources)) . '" sizes="' . e($sizes) . '"';
         } else {
             static $dimensions = [];

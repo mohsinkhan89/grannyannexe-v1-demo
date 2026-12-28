@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "lighthouse": "13.0.1",
+    "puppeteer-core": "24.34.0"
+  }
+}
